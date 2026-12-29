@@ -2,6 +2,8 @@
 
 # AvioWeave Plants
 
+[![AvioWeave Plants: 41 species through the seasons. Purple coneflowers and black-eyed Susans among tall grasses and ferns on a hilltop, with a valley and river under a sunrise.](docs/social-preview-640.jpg)](docs/social-preview.jpg)
+
 Procedural wildflowers, weeds, ferns, clumping grasses, rushes and vines for three.js: 41 species of Virginia, the
 Mid-Atlantic and the Southeast, each going through its own year (green-up, buds, flowers, seed heads, floating
 seeds, fall color, dried winter stalks, evergreen rosettes, or nothing at all once a spring ephemeral is gone),
@@ -192,4 +194,5 @@ Integration notes for AvioWeave Sim, Surfaces and Trees: [docs/INTEGRATION.md](d
   (2024). Facts are cited, no page text or images are copied; the short values each source gave are in
   `docs/research/source-facts.json`. Wind bands: NWS Beaufort scale. Details: [docs/SOURCES.md](docs/SOURCES.md).
 * Demo: three.js r187 (MIT, `docs/vendor/three-LICENSE`) with its OrbitControls add-on. Scene layouts are seeded
-  random, not real data. AvioWeave icon (`docs/brand/`): artwork by Lewis Moten.
+  random, not real data. AvioWeave icon (`docs/brand/`): artwork by Lewis Moten. The AvioWeave name and icon and the social preview images
+  (`docs/social-preview*.jpg`) follow the [AvioWeave logo terms](https://github.com/avioweave/brand-kit/blob/main/TRADEMARKS.md), not the MIT license.
