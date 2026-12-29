@@ -42,7 +42,7 @@ let n = 0, blankOk = 0;
 for (const sp of meta.species) {
   for (const [day, label] of seasons) {
     const r = await page.evaluate(async ([sp, day]) => {
-      const P = await import('/src/index.js');
+      const P = await import(new URL('../src/index.js', location.href).href);
       window.demo.set({ view: 'species', species: sp, day, zone: '7a' }, false);
       window.demo.render(0.03);
       const st = P.plantState(P.getSpecies(sp), day, 200, 0.5, P.SPECIES_TABLE, { zone: '7a' });
