@@ -1,0 +1,50 @@
+{
+  "name": "@avioweave/plants",
+  "version": "0.1.0",
+  "description": "AvioWeave Plants: procedural three.js wildflowers, weeds, ferns, clumping grasses, rushes and vines (41 species of Virginia, the Mid-Atlantic and the Southeast) with a full year of seasons driven by date and USDA zone or latitude, wind sway, walking / near / mid / aerial distance tiers and location seeds. Part of the AvioWeave family.",
+  "type": "module",
+  "main": "src/index.js",
+  "exports": {
+    ".": "./src/index.js",
+    "./species.json": "./src/species.json",
+    "./package.json": "./package.json"
+  },
+  "files": [
+    "src/",
+    "README.md",
+    "LICENSE"
+  ],
+  "scripts": {
+    "test": "node --test test/*.test.mjs",
+    "test:browser": "node test/browser-demo.mjs",
+    "species": "node scripts/build-species.mjs"
+  },
+  "peerDependencies": {
+    "three": ">=0.170.0"
+  },
+  "devDependencies": {
+    "three": "0.187.0"
+  },
+  "keywords": [
+    "avioweave",
+    "three",
+    "threejs",
+    "procedural",
+    "plants",
+    "wildflowers",
+    "grass",
+    "ferns",
+    "phenology",
+    "seasons",
+    "level-of-detail",
+    "flight-simulator"
+  ],
+  "author": "Lewis Moten",
+  "license": "MIT",
+  "homepage": "https://avioweave.github.io/plants/",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/avioweave/plants.git"
+  },
+  "private": true
+}

@@ -1,0 +1,24 @@
+html, body { margin: 0; height: 100%; background: #9cb8d4; font: 13px/1.35 system-ui, -apple-system, "Segoe UI", sans-serif; color: #10202e; }
+main { position: fixed; inset: 0; overflow: hidden; }
+canvas#scene { display: block; width: 100%; height: 100%; outline: none; touch-action: none; }
+.nogl { position: absolute; top: 40%; width: 100%; text-align: center; font-size: 16px; }
+.bar { position: absolute; left: 8px; right: 8px; top: 8px; display: flex; flex-wrap: wrap; gap: 6px 12px; align-items: center;
+  padding: 6px 10px; background: rgba(252, 251, 251, 0.88); border-radius: 8px; box-shadow: 0 1px 4px rgba(0, 9, 34, 0.25); }
+.bar label { display: inline-flex; align-items: center; gap: 4px; white-space: nowrap; }
+.bar label[hidden] { display: none; }
+.bar select, .bar input[type=range] { font: inherit; max-width: 170px; }
+.bar .chk { gap: 2px; }
+.bar .home { display: inline-flex; line-height: 0; }
+.bar .title a { color: #000922; text-decoration: none; }
+#dayOut { display: inline-block; min-width: 52px; }
+#windOut { display: inline-block; min-width: 92px; }
+.stats { position: absolute; left: 8px; bottom: 8px; padding: 4px 8px; background: rgba(0, 9, 34, 0.72); color: #fcfbfb;
+  border-radius: 6px; font: 12px/1.35 ui-monospace, SFMono-Regular, Menlo, monospace; white-space: pre; pointer-events: none; }
+.help { position: absolute; right: 8px; bottom: 8px; margin: 0; padding: 4px 8px; background: rgba(252, 251, 251, 0.85);
+  border-radius: 6px; max-width: 46%; }
+#labels { position: absolute; inset: 0; pointer-events: none; }
+#labels div { position: absolute; transform: translate(-50%, 0); font-size: 11px; color: #000922; text-shadow: 0 0 3px #fff, 0 0 3px #fff;
+  white-space: nowrap; }
+#labels div.s { font-size: 10px; color: #2a3a2a; }
+#labels div.h { font-size: 13px; font-weight: 600; transform: translate(0, -50%); }
+@media (max-width: 760px) { .help { display: none; } .bar select, .bar input[type=range] { max-width: 120px; } }

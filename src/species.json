@@ -1,0 +1,4602 @@
+{
+ "format": "avioweave/plant-species@1",
+ "doy_reference": "Day of year at Front Royal, Virginia (38.92 N, 200 m, USDA zone 7a), mean year. Same reference as AvioWeave Trees. Spring dates shift later by 4 days per 122 m (400 ft) of elevation and fall dates earlier by 2.5 days per 122 m (Hopkins' bioclimatic law, approximation); latitude or USDA zone shift them further (see climate.js).",
+ "elev_spring_days_per_m": 0.03278688524590164,
+ "elev_fall_days_per_m": 0.020491803278688523,
+ "reference_zone": "7a",
+ "zones_note": "USDA plant hardiness zones [min, max] as numbers, .5 = 'b' (7.5 = 7b), the same format as AvioWeave Trees' traits.json. From the NC State Extension Plant Toolbox lists (e.g. '3a ... 8b' = [3, 8.5]); species with 'zones' in estimates are estimates.",
+ "references": {
+  "usda": {
+   "title": "USDA NRCS PLANTS Database: plant profile (native status, duration, growth habit)",
+   "license": "US government work, public domain"
+  },
+  "ncsu": {
+   "title": "North Carolina Extension Gardener Plant Toolbox, NC State University (USDA hardiness zones, height, bloom season, flower/leaf traits)",
+   "license": "facts cited, page text not copied"
+  },
+  "lbj": {
+   "title": "Lady Bird Johnson Wildflower Center Native Plant Database, University of Texas at Austin (bloom months across the range, size notes)",
+   "license": "facts cited, page text not copied"
+  },
+  "va_dcr": {
+   "title": "Virginia DCR Natural Heritage, Virginia Invasive Plant Species List (effective September 2024)",
+   "url": "https://www.dcr.virginia.gov/natural-heritage/document/nh-invasive-plant-list-2024.pdf",
+   "license": "Commonwealth of Virginia publication, facts cited"
+  }
+ },
+ "habitats": [
+  "meadow",
+  "roadside",
+  "lawn",
+  "woodland",
+  "woodland_edge",
+  "wetland",
+  "dune",
+  "garden"
+ ],
+ "species": [
+  {
+   "id": 1,
+   "key": "black_eyed_susan",
+   "common": "Black-eyed Susan",
+   "latin": "Rudbeckia hirta",
+   "usda_symbol": "RUHI2",
+   "group": "wildflower",
+   "form": "upright",
+   "duration": "biennial",
+   "native": true,
+   "invasive": false,
+   "zones": [
+    3,
+    8.5
+   ],
+   "height_m": [
+    0.6,
+    1.2
+   ],
+   "spread_m": [
+    0.3,
+    0.6
+   ],
+   "habitats": [
+    "meadow",
+    "roadside",
+    "garden"
+   ],
+   "abundance": 4,
+   "leaf": {
+    "shape": "lanceolate",
+    "length_m": 0.1,
+    "arrangement": "alternate",
+    "hairy": true
+   },
+   "flower": {
+    "type": "ray",
+    "size_m": 0.07,
+    "petals": 13,
+    "droop": 0.15,
+    "center": "#3a2418",
+    "cone": 0.35,
+    "heads": [
+     3,
+     9
+    ]
+   },
+   "seedhead": {
+    "type": "cone",
+    "color": "#2a1d15"
+   },
+   "colors": {
+    "spring": "#7c9a45",
+    "summer": "#4f6b2f",
+    "fall": [
+     "#7d6a3a",
+     "#5f4a2e"
+    ],
+    "winter": "#5c4a36",
+    "flower": "#f2b318"
+   },
+   "pheno": {
+    "bud": 90,
+    "leaf": 150,
+    "flower": [
+     160,
+     250
+    ],
+    "seed": [
+     215,
+     300
+    ],
+    "color": 270,
+    "peak": 295,
+    "drop": 310,
+    "persist": 100,
+    "winter": "stalk"
+   },
+   "note": "golden rays around a dark brown cone; dark seed cones stand through winter",
+   "estimates": [
+    "pheno"
+   ],
+   "sources": [
+    {
+     "ref": "usda",
+     "url": "https://plants.usda.gov/plant-profile/RUHI2",
+     "symbol": "RUHI2",
+     "fields": [
+      "native",
+      "duration",
+      "group"
+     ]
+    },
+    {
+     "ref": "ncsu",
+     "url": "https://plants.ces.ncsu.edu/plants/rudbeckia-hirta/",
+     "fields": [
+      "zones",
+      "height_m",
+      "bloom season",
+      "colors"
+     ]
+    },
+    {
+     "ref": "lbj",
+     "url": "https://www.wildflower.org/plants/result.php?id_plant=RUHI2",
+     "fields": [
+      "bloom months",
+      "size notes"
+     ]
+    }
+   ]
+  },
+  {
+   "id": 2,
+   "key": "purple_coneflower",
+   "common": "Purple coneflower",
+   "latin": "Echinacea purpurea",
+   "usda_symbol": "ECPU",
+   "group": "wildflower",
+   "form": "upright",
+   "duration": "perennial",
+   "native": true,
+   "invasive": false,
+   "zones": [
+    3,
+    8.5
+   ],
+   "height_m": [
+    0.9,
+    1.2
+   ],
+   "spread_m": [
+    0.4,
+    0.6
+   ],
+   "habitats": [
+    "meadow",
+    "garden",
+    "roadside"
+   ],
+   "abundance": 2,
+   "leaf": {
+    "shape": "ovate",
+    "length_m": 0.12,
+    "arrangement": "alternate",
+    "hairy": true
+   },
+   "flower": {
+    "type": "ray",
+    "size_m": 0.1,
+    "petals": 15,
+    "droop": 0.75,
+    "center": "#8a4a1c",
+    "cone": 0.7,
+    "heads": [
+     2,
+     6
+    ]
+   },
+   "seedhead": {
+    "type": "cone",
+    "color": "#2b1f17"
+   },
+   "colors": {
+    "spring": "#6f8f43",
+    "summer": "#46632d",
+    "fall": [
+     "#6e5d36",
+     "#4f3f2b"
+    ],
+    "winter": "#4b3a2c",
+    "flower": "#c46ba6",
+    "flower_variants": [
+     "#c46ba6",
+     "#b9609c",
+     "#d07fb3"
+    ]
+   },
+   "pheno": {
+    "bud": 95,
+    "leaf": 150,
+    "flower": [
+     170,
+     240
+    ],
+    "seed": [
+     215,
+     320
+    ],
+    "color": 265,
+    "peak": 290,
+    "drop": 305,
+    "persist": 90,
+    "winter": "stalk"
+   },
+   "note": "drooping pink-purple rays around a spiny orange-brown cone; black cones in winter",
+   "estimates": [
+    "pheno"
+   ],
+   "sources": [
+    {
+     "ref": "usda",
+     "url": "https://plants.usda.gov/plant-profile/ECPU",
+     "symbol": "ECPU",
+     "fields": [
+      "native",
+      "duration",
+      "group"
+     ]
+    },
+    {
+     "ref": "ncsu",
+     "url": "https://plants.ces.ncsu.edu/plants/echinacea-purpurea/",
+     "fields": [
+      "zones",
+      "height_m",
+      "bloom season",
+      "colors"
+     ]
+    },
+    {
+     "ref": "lbj",
+     "url": "https://www.wildflower.org/plants/result.php?id_plant=ECPU",
+     "fields": [
+      "bloom months",
+      "size notes"
+     ]
+    }
+   ]
+  },
+  {
+   "id": 3,
+   "key": "queen_annes_lace",
+   "common": "Queen Anne's lace",
+   "latin": "Daucus carota",
+   "usda_symbol": "DACA6",
+   "group": "weed",
+   "form": "upright",
+   "duration": "biennial",
+   "native": false,
+   "invasive": false,
+   "zones": [
+    4,
+    11.5
+   ],
+   "height_m": [
+    0.5,
+    1.2
+   ],
+   "spread_m": [
+    0.3,
+    0.5
+   ],
+   "habitats": [
+    "roadside",
+    "meadow"
+   ],
+   "abundance": 5,
+   "leaf": {
+    "shape": "pinnate",
+    "length_m": 0.15,
+    "arrangement": "alternate"
+   },
+   "flower": {
+    "type": "umbel",
+    "size_m": 0.13,
+    "center": "#4a1c3a",
+    "dome": -0.1,
+    "heads": [
+     3,
+     8
+    ]
+   },
+   "seedhead": {
+    "type": "nest",
+    "color": "#8a7a5c"
+   },
+   "colors": {
+    "spring": "#7c9a4c",
+    "summer": "#5a7a3a",
+    "fall": [
+     "#7c6a44",
+     "#5f5235"
+    ],
+    "winter": "#7a6a50",
+    "flower": "#f3f1e8"
+   },
+   "pheno": {
+    "bud": 80,
+    "leaf": 150,
+    "flower": [
+     165,
+     260
+    ],
+    "seed": [
+     220,
+     330
+    ],
+    "color": 275,
+    "peak": 300,
+    "drop": 315,
+    "persist": 90,
+    "winter": "stalk"
+   },
+   "note": "flat white lace umbels, often a dark floret in the center; curls into a bird's nest in seed",
+   "estimates": [
+    "height_m",
+    "pheno"
+   ],
+   "sources": [
+    {
+     "ref": "usda",
+     "url": "https://plants.usda.gov/plant-profile/DACA6",
+     "symbol": "DACA6",
+     "fields": [
+      "native",
+      "duration",
+      "group"
+     ]
+    },
+    {
+     "ref": "ncsu",
+     "url": "https://plants.ces.ncsu.edu/plants/daucus-carota/",
+     "fields": [
+      "zones",
+      "height_m",
+      "bloom season",
+      "colors"
+     ]
+    }
+   ]
+  },
+  {
+   "id": 4,
+   "key": "chicory",
+   "common": "Chicory",
+   "latin": "Cichorium intybus",
+   "usda_symbol": "CIIN",
+   "group": "weed",
+   "form": "upright",
+   "duration": "perennial",
+   "native": false,
+   "invasive": false,
+   "zones": [
+    3,
+    8.5
+   ],
+   "height_m": [
+    0.9,
+    1.2
+   ],
+   "spread_m": [
+    0.3,
+    0.6
+   ],
+   "habitats": [
+    "roadside",
+    "meadow"
+   ],
+   "abundance": 4,
+   "leaf": {
+    "shape": "lanceolate",
+    "length_m": 0.12,
+    "arrangement": "basal"
+   },
+   "flower": {
+    "type": "ray",
+    "size_m": 0.035,
+    "petals": 16,
+    "droop": 0.0,
+    "center": "#6f86c9",
+    "cone": 0.05,
+    "heads": [
+     10,
+     24
+    ],
+    "along": true
+   },
+   "seedhead": {
+    "type": "none",
+    "color": "#7b6a4d"
+   },
+   "colors": {
+    "spring": "#6f8f4a",
+    "summer": "#5d7a3f",
+    "fall": [
+     "#7a6c49",
+     "#5f5639"
+    ],
+    "winter": "#7d6d55",
+    "flower": "#7d9be6"
+   },
+   "pheno": {
+    "bud": 85,
+    "leaf": 140,
+    "flower": [
+     160,
+     270
+    ],
+    "seed": [
+     210,
+     300
+    ],
+    "color": 280,
+    "peak": 300,
+    "drop": 315,
+    "persist": 80,
+    "winter": "stalk"
+   },
+   "note": "sky-blue flowers stuck along wiry, nearly leafless stems; roadside staple",
+   "estimates": [
+    "pheno"
+   ],
+   "sources": [
+    {
+     "ref": "usda",
+     "url": "https://plants.usda.gov/plant-profile/CIIN",
+     "symbol": "CIIN",
+     "fields": [
+      "native",
+      "duration",
+      "group"
+     ]
+    },
+    {
+     "ref": "ncsu",
+     "url": "https://plants.ces.ncsu.edu/plants/cichorium-intybus/",
+     "fields": [
+      "zones",
+      "height_m",
+      "bloom season",
+      "colors"
+     ]
+    }
+   ]
+  },
+  {
+   "id": 5,
+   "key": "common_milkweed",
+   "common": "Common milkweed",
+   "latin": "Asclepias syriaca",
+   "usda_symbol": "ASSY",
+   "group": "wildflower",
+   "form": "upright",
+   "duration": "perennial",
+   "native": true,
+   "invasive": false,
+   "zones": [
+    3,
+    9.5
+   ],
+   "height_m": [
+    0.9,
+    1.5
+   ],
+   "spread_m": [
+    0.3,
+    0.6
+   ],
+   "habitats": [
+    "meadow",
+    "roadside"
+   ],
+   "abundance": 3,
+   "leaf": {
+    "shape": "ovate",
+    "length_m": 0.17,
+    "width": 0.45,
+    "arrangement": "opposite"
+   },
+   "flower": {
+    "type": "umbel",
+    "size_m": 0.09,
+    "center": "#b66a8a",
+    "dome": 0.6,
+    "drooping": true,
+    "heads": [
+     2,
+     4
+    ],
+    "axils": true
+   },
+   "seedhead": {
+    "type": "pod",
+    "color": "#8f8f6a",
+    "particle": "silk"
+   },
+   "colors": {
+    "spring": "#7d9a5a",
+    "summer": "#55744a",
+    "fall": [
+     "#c2a94a",
+     "#8c7542"
+    ],
+    "winter": "#6e5d48",
+    "flower": "#d495b0"
+   },
+   "pheno": {
+    "bud": 120,
+    "leaf": 160,
+    "flower": [
+     165,
+     200
+    ],
+    "seed": [
+     215,
+     300
+    ],
+    "release": [
+     265,
+     330
+    ],
+    "color": 255,
+    "peak": 275,
+    "drop": 295,
+    "persist": 60,
+    "winter": "stalk"
+   },
+   "note": "broad opposite leaves, drooping balls of dusky pink flowers, warty pods that split and float silk in fall",
+   "estimates": [
+    "pheno"
+   ],
+   "sources": [
+    {
+     "ref": "usda",
+     "url": "https://plants.usda.gov/plant-profile/ASSY",
+     "symbol": "ASSY",
+     "fields": [
+      "native",
+      "duration",
+      "group"
+     ]
+    },
+    {
+     "ref": "ncsu",
+     "url": "https://plants.ces.ncsu.edu/plants/asclepias-syriaca/",
+     "fields": [
+      "zones",
+      "height_m",
+      "bloom season",
+      "colors"
+     ]
+    },
+    {
+     "ref": "lbj",
+     "url": "https://www.wildflower.org/plants/result.php?id_plant=ASSY",
+     "fields": [
+      "bloom months",
+      "size notes"
+     ]
+    }
+   ]
+  },
+  {
+   "id": 6,
+   "key": "butterfly_weed",
+   "common": "Butterfly weed",
+   "latin": "Asclepias tuberosa",
+   "usda_symbol": "ASTU",
+   "group": "wildflower",
+   "form": "upright",
+   "duration": "perennial",
+   "native": true,
+   "invasive": false,
+   "zones": [
+    3,
+    9.5
+   ],
+   "height_m": [
+    0.3,
+    0.6
+   ],
+   "spread_m": [
+    0.3,
+    0.5
+   ],
+   "habitats": [
+    "meadow",
+    "roadside",
+    "garden"
+   ],
+   "abundance": 2,
+   "leaf": {
+    "shape": "lanceolate",
+    "length_m": 0.08,
+    "arrangement": "alternate",
+    "dense": true
+   },
+   "flower": {
+    "type": "umbel",
+    "size_m": 0.07,
+    "center": "#e86a10",
+    "dome": 0.15,
+    "heads": [
+     3,
+     8
+    ]
+   },
+   "seedhead": {
+    "type": "pod",
+    "color": "#7d8a5a",
+    "particle": "silk"
+   },
+   "colors": {
+    "spring": "#6f8c40",
+    "summer": "#4e6c2e",
+    "fall": [
+     "#a8913d",
+     "#7a6534"
+    ],
+    "winter": "#5a4a38",
+    "flower": "#f07a12",
+    "flower_variants": [
+     "#f07a12",
+     "#f59a1c",
+     "#e8650f"
+    ]
+   },
+   "pheno": {
+    "bud": 130,
+    "leaf": 165,
+    "flower": [
+     160,
+     215
+    ],
+    "seed": [
+     225,
+     290
+    ],
+    "release": [
+     260,
+     300
+    ],
+    "color": 265,
+    "peak": 285,
+    "drop": 300,
+    "winter": "gone"
+   },
+   "note": "flat clusters of bright orange in early summer, narrow pods",
+   "estimates": [
+    "pheno"
+   ],
+   "sources": [
+    {
+     "ref": "usda",
+     "url": "https://plants.usda.gov/plant-profile/ASTU",
+     "symbol": "ASTU",
+     "fields": [
+      "native",
+      "duration",
+      "group"
+     ]
+    },
+    {
+     "ref": "ncsu",
+     "url": "https://plants.ces.ncsu.edu/plants/asclepias-tuberosa/",
+     "fields": [
+      "zones",
+      "height_m",
+      "bloom season",
+      "colors"
+     ]
+    },
+    {
+     "ref": "lbj",
+     "url": "https://www.wildflower.org/plants/result.php?id_plant=ASTU",
+     "fields": [
+      "bloom months",
+      "size notes"
+     ]
+    }
+   ]
+  },
+  {
+   "id": 7,
+   "key": "canada_goldenrod",
+   "common": "Canada goldenrod",
+   "latin": "Solidago canadensis",
+   "usda_symbol": "SOCA6",
+   "group": "wildflower",
+   "form": "upright",
+   "duration": "perennial",
+   "native": true,
+   "invasive": false,
+   "zones": [
+    5,
+    9.5
+   ],
+   "height_m": [
+    0.6,
+    1.8
+   ],
+   "spread_m": [
+    0.3,
+    0.6
+   ],
+   "habitats": [
+    "meadow",
+    "roadside",
+    "woodland_edge"
+   ],
+   "abundance": 5,
+   "leaf": {
+    "shape": "lanceolate",
+    "length_m": 0.1,
+    "arrangement": "alternate",
+    "dense": true
+   },
+   "flower": {
+    "type": "plume",
+    "size_m": 0.3,
+    "heads": [
+     1,
+     1
+    ]
+   },
+   "seedhead": {
+    "type": "plume",
+    "color": "#9a9282",
+    "particle": "pappus"
+   },
+   "colors": {
+    "spring": "#7a9a45",
+    "summer": "#4f6e31",
+    "fall": [
+     "#8b7a3c",
+     "#6a5a36"
+    ],
+    "winter": "#7a6e5c",
+    "flower": "#e9c21b"
+   },
+   "pheno": {
+    "bud": 90,
+    "leaf": 170,
+    "flower": [
+     240,
+     290
+    ],
+    "seed": [
+     285,
+     340
+    ],
+    "release": [
+     300,
+     20
+    ],
+    "color": 280,
+    "peak": 300,
+    "drop": 315,
+    "persist": 100,
+    "winter": "stalk"
+   },
+   "note": "arching golden plumes in September; gray fluff on tan stalks all winter",
+   "estimates": [
+    "pheno"
+   ],
+   "sources": [
+    {
+     "ref": "usda",
+     "url": "https://plants.usda.gov/plant-profile/SOCA6",
+     "symbol": "SOCA6",
+     "fields": [
+      "native",
+      "duration",
+      "group"
+     ]
+    },
+    {
+     "ref": "ncsu",
+     "url": "https://plants.ces.ncsu.edu/plants/solidago-canadensis/",
+     "fields": [
+      "zones",
+      "height_m",
+      "bloom season",
+      "colors"
+     ]
+    },
+    {
+     "ref": "lbj",
+     "url": "https://www.wildflower.org/plants/result.php?id_plant=SOCA6",
+     "fields": [
+      "bloom months",
+      "size notes"
+     ]
+    }
+   ]
+  },
+  {
+   "id": 8,
+   "key": "new_england_aster",
+   "common": "New England aster",
+   "latin": "Symphyotrichum novae-angliae",
+   "usda_symbol": "SYNO2",
+   "group": "wildflower",
+   "form": "upright",
+   "duration": "perennial",
+   "native": true,
+   "invasive": false,
+   "zones": [
+    4,
+    8.5
+   ],
+   "height_m": [
+    0.9,
+    1.8
+   ],
+   "spread_m": [
+    0.6,
+    0.9
+   ],
+   "habitats": [
+    "meadow",
+    "roadside",
+    "wetland"
+   ],
+   "abundance": 3,
+   "leaf": {
+    "shape": "lanceolate",
+    "length_m": 0.09,
+    "arrangement": "alternate",
+    "dense": true,
+    "clasping": true
+   },
+   "flower": {
+    "type": "ray",
+    "size_m": 0.045,
+    "petals": 40,
+    "droop": 0.05,
+    "center": "#e0a81c",
+    "cone": 0.1,
+    "heads": [
+     20,
+     40
+    ],
+    "cluster": true
+   },
+   "seedhead": {
+    "type": "puffs",
+    "color": "#a89e8a",
+    "particle": "pappus"
+   },
+   "colors": {
+    "spring": "#6f8f45",
+    "summer": "#4c6a30",
+    "fall": [
+     "#7d6c3f",
+     "#5d4e33"
+    ],
+    "winter": "#5f5040",
+    "flower": "#7b4fb5",
+    "flower_variants": [
+     "#7b4fb5",
+     "#8c5cc4",
+     "#a04f9c"
+    ]
+   },
+   "pheno": {
+    "bud": 95,
+    "leaf": 180,
+    "flower": [
+     250,
+     295
+    ],
+    "seed": [
+     290,
+     335
+    ],
+    "color": 285,
+    "peak": 305,
+    "drop": 320,
+    "persist": 60,
+    "winter": "stalk"
+   },
+   "note": "purple daisies with yellow centers, the last big color of fall",
+   "estimates": [
+    "pheno"
+   ],
+   "sources": [
+    {
+     "ref": "usda",
+     "url": "https://plants.usda.gov/plant-profile/SYNO2",
+     "symbol": "SYNO2",
+     "fields": [
+      "native",
+      "duration",
+      "group"
+     ]
+    },
+    {
+     "ref": "ncsu",
+     "url": "https://plants.ces.ncsu.edu/plants/symphyotrichum-novae-angliae/",
+     "fields": [
+      "zones",
+      "height_m",
+      "bloom season",
+      "colors"
+     ]
+    },
+    {
+     "ref": "lbj",
+     "url": "https://www.wildflower.org/plants/result.php?id_plant=SYNO2",
+     "fields": [
+      "bloom months",
+      "size notes"
+     ]
+    }
+   ]
+  },
+  {
+   "id": 9,
+   "key": "joe_pye_weed",
+   "common": "Hollow Joe-Pye weed",
+   "latin": "Eutrochium fistulosum",
+   "usda_symbol": "EUFI14",
+   "group": "wildflower",
+   "form": "upright",
+   "duration": "perennial",
+   "native": true,
+   "invasive": false,
+   "zones": [
+    4,
+    8.5
+   ],
+   "height_m": [
+    1.2,
+    2.4
+   ],
+   "spread_m": [
+    0.6,
+    1.0
+   ],
+   "habitats": [
+    "wetland",
+    "meadow",
+    "woodland_edge"
+   ],
+   "abundance": 2,
+   "leaf": {
+    "shape": "lanceolate",
+    "length_m": 0.2,
+    "arrangement": "whorl",
+    "whorl": 4
+   },
+   "flower": {
+    "type": "dome",
+    "size_m": 0.3,
+    "heads": [
+     1,
+     1
+    ]
+   },
+   "seedhead": {
+    "type": "dome",
+    "color": "#7a5d4c",
+    "particle": "pappus"
+   },
+   "colors": {
+    "spring": "#6f8c45",
+    "summer": "#4a6a30",
+    "fall": [
+     "#7d6a3e",
+     "#5d4a33"
+    ],
+    "winter": "#5d4a3c",
+    "flower": "#c78fb0",
+    "flower_variants": [
+     "#c78fb0",
+     "#b97ea3",
+     "#d29dbb"
+    ]
+   },
+   "pheno": {
+    "bud": 105,
+    "leaf": 180,
+    "flower": [
+     200,
+     255
+    ],
+    "seed": [
+     250,
+     310
+    ],
+    "color": 270,
+    "peak": 295,
+    "drop": 310,
+    "persist": 80,
+    "winter": "stalk"
+   },
+   "note": "tall purple-stemmed plant with whorled leaves and a big dusky-pink dome",
+   "estimates": [
+    "pheno"
+   ],
+   "sources": [
+    {
+     "ref": "usda",
+     "url": "https://plants.usda.gov/plant-profile/EUFI14",
+     "symbol": "EUFI14",
+     "fields": [
+      "native",
+      "duration",
+      "group"
+     ]
+    },
+    {
+     "ref": "ncsu",
+     "url": "https://plants.ces.ncsu.edu/plants/eutrochium-fistulosum/",
+     "fields": [
+      "zones",
+      "height_m",
+      "bloom season",
+      "colors"
+     ]
+    },
+    {
+     "ref": "lbj",
+     "url": "https://www.wildflower.org/plants/result.php?id_plant=EUFI14",
+     "fields": [
+      "bloom months",
+      "size notes"
+     ]
+    }
+   ]
+  },
+  {
+   "id": 10,
+   "key": "ironweed",
+   "common": "New York ironweed",
+   "latin": "Vernonia noveboracensis",
+   "usda_symbol": "VENO",
+   "group": "wildflower",
+   "form": "upright",
+   "duration": "perennial",
+   "native": true,
+   "invasive": false,
+   "zones": [
+    5,
+    9.5
+   ],
+   "height_m": [
+    1.5,
+    2.4
+   ],
+   "spread_m": [
+    0.6,
+    1.0
+   ],
+   "habitats": [
+    "meadow",
+    "wetland",
+    "roadside"
+   ],
+   "abundance": 2,
+   "leaf": {
+    "shape": "lanceolate",
+    "length_m": 0.15,
+    "arrangement": "alternate",
+    "dense": true
+   },
+   "flower": {
+    "type": "cyme",
+    "size_m": 0.22,
+    "heads": [
+     1,
+     1
+    ]
+   },
+   "seedhead": {
+    "type": "cyme",
+    "color": "#7a4f37",
+    "particle": "pappus"
+   },
+   "colors": {
+    "spring": "#6f8c45",
+    "summer": "#466630",
+    "fall": [
+     "#6e5c38",
+     "#544430"
+    ],
+    "winter": "#4f3e30",
+    "flower": "#7a2fa0"
+   },
+   "pheno": {
+    "bud": 110,
+    "leaf": 185,
+    "flower": [
+     215,
+     260
+    ],
+    "seed": [
+     260,
+     310
+    ],
+    "color": 275,
+    "peak": 295,
+    "drop": 310,
+    "persist": 80,
+    "winter": "stalk"
+   },
+   "note": "deep purple flat-topped clusters in August; rusty seed heads after",
+   "estimates": [
+    "pheno"
+   ],
+   "sources": [
+    {
+     "ref": "usda",
+     "url": "https://plants.usda.gov/plant-profile/VENO",
+     "symbol": "VENO",
+     "fields": [
+      "native",
+      "duration",
+      "group"
+     ]
+    },
+    {
+     "ref": "ncsu",
+     "url": "https://plants.ces.ncsu.edu/plants/vernonia-noveboracensis/",
+     "fields": [
+      "zones",
+      "height_m",
+      "bloom season",
+      "colors"
+     ]
+    },
+    {
+     "ref": "lbj",
+     "url": "https://www.wildflower.org/plants/result.php?id_plant=VENO",
+     "fields": [
+      "bloom months",
+      "size notes"
+     ]
+    }
+   ]
+  },
+  {
+   "id": 11,
+   "key": "wild_bergamot",
+   "common": "Wild bergamot",
+   "latin": "Monarda fistulosa",
+   "usda_symbol": "MOFI",
+   "group": "wildflower",
+   "form": "upright",
+   "duration": "perennial",
+   "native": true,
+   "invasive": false,
+   "zones": [
+    3,
+    9.5
+   ],
+   "height_m": [
+    0.6,
+    1.2
+   ],
+   "spread_m": [
+    0.5,
+    0.9
+   ],
+   "habitats": [
+    "meadow",
+    "roadside",
+    "woodland_edge",
+    "garden"
+   ],
+   "abundance": 3,
+   "leaf": {
+    "shape": "lanceolate",
+    "length_m": 0.08,
+    "arrangement": "opposite"
+   },
+   "flower": {
+    "type": "head",
+    "size_m": 0.07,
+    "tubes": true,
+    "heads": [
+     4,
+     10
+    ]
+   },
+   "seedhead": {
+    "type": "ball",
+    "color": "#3d3029"
+   },
+   "colors": {
+    "spring": "#748f50",
+    "summer": "#557048",
+    "fall": [
+     "#7d5e4a",
+     "#5d4a3c"
+    ],
+    "winter": "#4a3b31",
+    "flower": "#c39ad6"
+   },
+   "pheno": {
+    "bud": 95,
+    "leaf": 160,
+    "flower": [
+     175,
+     220
+    ],
+    "seed": [
+     225,
+     300
+    ],
+    "color": 265,
+    "peak": 290,
+    "drop": 305,
+    "persist": 80,
+    "winter": "stalk"
+   },
+   "note": "lavender shaggy pompoms on square stems; dark round heads in winter",
+   "estimates": [
+    "pheno"
+   ],
+   "sources": [
+    {
+     "ref": "usda",
+     "url": "https://plants.usda.gov/plant-profile/MOFI",
+     "symbol": "MOFI",
+     "fields": [
+      "native",
+      "duration",
+      "group"
+     ]
+    },
+    {
+     "ref": "ncsu",
+     "url": "https://plants.ces.ncsu.edu/plants/monarda-fistulosa/",
+     "fields": [
+      "zones",
+      "height_m",
+      "bloom season",
+      "colors"
+     ]
+    },
+    {
+     "ref": "lbj",
+     "url": "https://www.wildflower.org/plants/result.php?id_plant=MOFI",
+     "fields": [
+      "bloom months",
+      "size notes"
+     ]
+    }
+   ]
+  },
+  {
+   "id": 12,
+   "key": "cardinal_flower",
+   "common": "Cardinal flower",
+   "latin": "Lobelia cardinalis",
+   "usda_symbol": "LOCA2",
+   "group": "wildflower",
+   "form": "upright",
+   "duration": "perennial",
+   "native": true,
+   "invasive": false,
+   "zones": [
+    3,
+    9.5
+   ],
+   "height_m": [
+    0.6,
+    1.5
+   ],
+   "spread_m": [
+    0.3,
+    0.6
+   ],
+   "habitats": [
+    "wetland",
+    "woodland_edge"
+   ],
+   "abundance": 1,
+   "leaf": {
+    "shape": "lanceolate",
+    "length_m": 0.1,
+    "arrangement": "alternate"
+   },
+   "flower": {
+    "type": "spike",
+    "size_m": 0.3,
+    "tubes": true,
+    "heads": [
+     1,
+     3
+    ]
+   },
+   "seedhead": {
+    "type": "spike",
+    "color": "#6e5940"
+   },
+   "colors": {
+    "spring": "#4f6b35",
+    "summer": "#3d5a2a",
+    "fall": [
+     "#6a3a2a",
+     "#4f3a2a"
+    ],
+    "winter": "#3f4f2f",
+    "flower": "#d0112b"
+   },
+   "pheno": {
+    "bud": 100,
+    "leaf": 180,
+    "flower": [
+     205,
+     265
+    ],
+    "seed": [
+     255,
+     310
+    ],
+    "color": 280,
+    "peak": 300,
+    "drop": 315,
+    "winter": "rosette"
+   },
+   "note": "scarlet spikes along streams in late summer; leaves stay as a low rosette in winter",
+   "estimates": [
+    "height_m",
+    "pheno"
+   ],
+   "sources": [
+    {
+     "ref": "usda",
+     "url": "https://plants.usda.gov/plant-profile/LOCA2",
+     "symbol": "LOCA2",
+     "fields": [
+      "native",
+      "duration",
+      "group"
+     ]
+    },
+    {
+     "ref": "ncsu",
+     "url": "https://plants.ces.ncsu.edu/plants/lobelia-cardinalis/",
+     "fields": [
+      "zones",
+      "height_m",
+      "bloom season",
+      "colors"
+     ]
+    },
+    {
+     "ref": "lbj",
+     "url": "https://www.wildflower.org/plants/result.php?id_plant=LOCA2",
+     "fields": [
+      "bloom months",
+      "size notes"
+     ]
+    }
+   ]
+  },
+  {
+   "id": 13,
+   "key": "jewelweed",
+   "common": "Jewelweed (spotted touch-me-not)",
+   "latin": "Impatiens capensis",
+   "usda_symbol": "IMCA",
+   "group": "wildflower",
+   "form": "upright",
+   "duration": "annual",
+   "native": true,
+   "invasive": false,
+   "zones": [
+    2,
+    11.5
+   ],
+   "height_m": [
+    0.6,
+    1.5
+   ],
+   "spread_m": [
+    0.4,
+    0.8
+   ],
+   "habitats": [
+    "wetland",
+    "woodland_edge",
+    "woodland"
+   ],
+   "abundance": 3,
+   "leaf": {
+    "shape": "ovate",
+    "length_m": 0.07,
+    "arrangement": "alternate",
+    "translucent": true
+   },
+   "flower": {
+    "type": "pouch",
+    "size_m": 0.025,
+    "heads": [
+     8,
+     20
+    ],
+    "dangle": true
+   },
+   "seedhead": {
+    "type": "capsule",
+    "color": "#6f8a4a"
+   },
+   "colors": {
+    "spring": "#8aa860",
+    "summer": "#6a8c4c",
+    "fall": [
+     "#9a9a5a",
+     "#7a6e48"
+    ],
+    "winter": "#6f5c48",
+    "flower": "#f08a1a"
+   },
+   "pheno": {
+    "bud": 100,
+    "leaf": 165,
+    "flower": [
+     195,
+     280
+    ],
+    "seed": [
+     205,
+     290
+    ],
+    "color": 270,
+    "peak": 285,
+    "drop": 295,
+    "winter": "gone"
+   },
+   "note": "succulent pale stems, dangling orange spotted pouches; dies at first frost",
+   "estimates": [
+    "pheno"
+   ],
+   "sources": [
+    {
+     "ref": "usda",
+     "url": "https://plants.usda.gov/plant-profile/IMCA",
+     "symbol": "IMCA",
+     "fields": [
+      "native",
+      "duration",
+      "group"
+     ]
+    },
+    {
+     "ref": "ncsu",
+     "url": "https://plants.ces.ncsu.edu/plants/impatiens-capensis/",
+     "fields": [
+      "zones",
+      "height_m",
+      "bloom season",
+      "colors"
+     ]
+    },
+    {
+     "ref": "lbj",
+     "url": "https://www.wildflower.org/plants/result.php?id_plant=IMCA",
+     "fields": [
+      "bloom months",
+      "size notes"
+     ]
+    }
+   ]
+  },
+  {
+   "id": 14,
+   "key": "pokeweed",
+   "common": "American pokeweed",
+   "latin": "Phytolacca americana",
+   "usda_symbol": "PHAM4",
+   "group": "weed",
+   "form": "upright",
+   "duration": "perennial",
+   "native": true,
+   "invasive": false,
+   "zones": [
+    4,
+    8.5
+   ],
+   "height_m": [
+    1.2,
+    3.0
+   ],
+   "spread_m": [
+    0.9,
+    1.5
+   ],
+   "habitats": [
+    "woodland_edge",
+    "roadside",
+    "meadow"
+   ],
+   "abundance": 1,
+   "leaf": {
+    "shape": "ovate",
+    "length_m": 0.22,
+    "width": 0.45,
+    "arrangement": "alternate"
+   },
+   "flower": {
+    "type": "raceme",
+    "size_m": 0.15,
+    "heads": [
+     3,
+     8
+    ]
+   },
+   "seedhead": {
+    "type": "berries",
+    "color": "#2a1030",
+    "stalk": "#b02a6a"
+   },
+   "colors": {
+    "spring": "#7a9a4a",
+    "summer": "#55753a",
+    "fall": [
+     "#9a3a5a",
+     "#8a7a3a"
+    ],
+    "winter": "#c9bfae",
+    "flower": "#e8e4d8",
+    "stem": "#a0306a"
+   },
+   "pheno": {
+    "bud": 115,
+    "leaf": 160,
+    "flower": [
+     170,
+     270
+    ],
+    "seed": [
+     215,
+     320
+    ],
+    "color": 280,
+    "peak": 300,
+    "drop": 310,
+    "persist": 30,
+    "winter": "stalk"
+   },
+   "note": "magenta stems, white racemes, drooping purple-black berry clusters (poisonous)",
+   "estimates": [
+    "pheno"
+   ],
+   "sources": [
+    {
+     "ref": "usda",
+     "url": "https://plants.usda.gov/plant-profile/PHAM4",
+     "symbol": "PHAM4",
+     "fields": [
+      "native",
+      "duration",
+      "group"
+     ]
+    },
+    {
+     "ref": "ncsu",
+     "url": "https://plants.ces.ncsu.edu/plants/phytolacca-americana/",
+     "fields": [
+      "zones",
+      "height_m",
+      "bloom season",
+      "colors"
+     ]
+    },
+    {
+     "ref": "lbj",
+     "url": "https://www.wildflower.org/plants/result.php?id_plant=PHAM4",
+     "fields": [
+      "bloom months",
+      "size notes"
+     ]
+    }
+   ]
+  },
+  {
+   "id": 15,
+   "key": "common_ragweed",
+   "common": "Common ragweed",
+   "latin": "Ambrosia artemisiifolia",
+   "usda_symbol": "AMAR2",
+   "group": "weed",
+   "form": "upright",
+   "duration": "annual",
+   "native": true,
+   "invasive": false,
+   "zones": [
+    3,
+    10.5
+   ],
+   "height_m": [
+    0.3,
+    1.0
+   ],
+   "spread_m": [
+    0.3,
+    0.6
+   ],
+   "habitats": [
+    "roadside",
+    "meadow",
+    "lawn"
+   ],
+   "abundance": 4,
+   "leaf": {
+    "shape": "pinnate",
+    "length_m": 0.08,
+    "arrangement": "opposite"
+   },
+   "flower": {
+    "type": "spike",
+    "size_m": 0.08,
+    "heads": [
+     4,
+     10
+    ],
+    "green": true
+   },
+   "seedhead": {
+    "type": "spike",
+    "color": "#6e6448"
+   },
+   "colors": {
+    "spring": "#7d9a50",
+    "summer": "#5f7d40",
+    "fall": [
+     "#8a6a40",
+     "#6a5236"
+    ],
+    "winter": "#7a6550",
+    "flower": "#b8b84a"
+   },
+   "pheno": {
+    "bud": 110,
+    "leaf": 180,
+    "flower": [
+     220,
+     265
+    ],
+    "seed": [
+     250,
+     300
+    ],
+    "color": 270,
+    "peak": 290,
+    "drop": 300,
+    "persist": 60,
+    "winter": "stalk"
+   },
+   "note": "ferny leaves and slender green-yellow pollen spikes in late summer (the hay-fever weed)",
+   "estimates": [
+    "zones",
+    "pheno"
+   ],
+   "sources": [
+    {
+     "ref": "usda",
+     "url": "https://plants.usda.gov/plant-profile/AMAR2",
+     "symbol": "AMAR2",
+     "fields": [
+      "native",
+      "duration",
+      "group"
+     ]
+    },
+    {
+     "ref": "ncsu",
+     "url": "https://plants.ces.ncsu.edu/plants/ambrosia-artemisiifolia/",
+     "fields": [
+      "zones",
+      "height_m",
+      "bloom season",
+      "colors"
+     ]
+    },
+    {
+     "ref": "lbj",
+     "url": "https://www.wildflower.org/plants/result.php?id_plant=AMAR2",
+     "fields": [
+      "bloom months",
+      "size notes"
+     ]
+    }
+   ]
+  },
+  {
+   "id": 16,
+   "key": "bull_thistle",
+   "common": "Bull thistle",
+   "latin": "Cirsium vulgare",
+   "usda_symbol": "CIVU",
+   "group": "weed",
+   "form": "upright",
+   "duration": "biennial",
+   "native": false,
+   "invasive": "medium",
+   "zones": [
+    3,
+    8.5
+   ],
+   "height_m": [
+    0.6,
+    1.5
+   ],
+   "spread_m": [
+    0.5,
+    0.9
+   ],
+   "habitats": [
+    "meadow",
+    "roadside"
+   ],
+   "abundance": 2,
+   "leaf": {
+    "shape": "spiny",
+    "length_m": 0.2,
+    "arrangement": "alternate"
+   },
+   "flower": {
+    "type": "thistle",
+    "size_m": 0.055,
+    "heads": [
+     3,
+     8
+    ]
+   },
+   "seedhead": {
+    "type": "puff",
+    "color": "#e8e2d0",
+    "particle": "pappus"
+   },
+   "colors": {
+    "spring": "#6f8a4f",
+    "summer": "#5a7444",
+    "fall": [
+     "#7a6a48",
+     "#5a4c38"
+    ],
+    "winter": "#6a5640",
+    "flower": "#b9409a"
+   },
+   "pheno": {
+    "bud": 85,
+    "leaf": 170,
+    "flower": [
+     190,
+     255
+    ],
+    "seed": [
+     215,
+     280
+    ],
+    "release": [
+     220,
+     290
+    ],
+    "color": 275,
+    "peak": 295,
+    "drop": 310,
+    "persist": 70,
+    "winter": "stalk"
+   },
+   "note": "spiny winged stems, purple brush heads on a spiny green base, white thistledown",
+   "estimates": [
+    "pheno"
+   ],
+   "sources": [
+    {
+     "ref": "usda",
+     "url": "https://plants.usda.gov/plant-profile/CIVU",
+     "symbol": "CIVU",
+     "fields": [
+      "native",
+      "duration",
+      "group"
+     ]
+    },
+    {
+     "ref": "ncsu",
+     "url": "https://plants.ces.ncsu.edu/plants/cirsium-vulgare/",
+     "fields": [
+      "zones",
+      "height_m",
+      "bloom season",
+      "colors"
+     ]
+    },
+    {
+     "ref": "va_dcr",
+     "url": "https://www.dcr.virginia.gov/natural-heritage/document/nh-invasive-plant-list-2024.pdf",
+     "fields": [
+      "invasive"
+     ]
+    }
+   ]
+  },
+  {
+   "id": 17,
+   "key": "virginia_bluebells",
+   "common": "Virginia bluebells",
+   "latin": "Mertensia virginica",
+   "usda_symbol": "MEVI3",
+   "group": "wildflower",
+   "form": "upright",
+   "duration": "perennial",
+   "native": true,
+   "invasive": false,
+   "zones": [
+    3,
+    9.5
+   ],
+   "height_m": [
+    0.45,
+    0.6
+   ],
+   "spread_m": [
+    0.3,
+    0.45
+   ],
+   "habitats": [
+    "woodland",
+    "wetland"
+   ],
+   "abundance": 3,
+   "leaf": {
+    "shape": "ovate",
+    "length_m": 0.12,
+    "width": 0.55,
+    "arrangement": "alternate",
+    "glaucous": true
+   },
+   "flower": {
+    "type": "bell",
+    "size_m": 0.025,
+    "heads": [
+     3,
+     7
+    ]
+   },
+   "seedhead": {
+    "type": "none",
+    "color": "#7a6a4a"
+   },
+   "colors": {
+    "spring": "#7d9a7a",
+    "summer": "#6c8a6a",
+    "fall": [
+     "#b0a060",
+     "#8a7a50"
+    ],
+    "winter": "#6a5a40",
+    "flower": "#6f8fe0",
+    "bud": "#e08ab0"
+   },
+   "pheno": {
+    "bud": 70,
+    "leaf": 95,
+    "flower": [
+     95,
+     125
+    ],
+    "seed": [
+     125,
+     150
+    ],
+    "color": 140,
+    "peak": 155,
+    "drop": 170,
+    "winter": "gone",
+    "ephemeral": true
+   },
+   "note": "pink buds opening to nodding sky-blue bells in April floodplains, gone by midsummer",
+   "estimates": [
+    "pheno"
+   ],
+   "sources": [
+    {
+     "ref": "usda",
+     "url": "https://plants.usda.gov/plant-profile/MEVI3",
+     "symbol": "MEVI3",
+     "fields": [
+      "native",
+      "duration",
+      "group"
+     ]
+    },
+    {
+     "ref": "ncsu",
+     "url": "https://plants.ces.ncsu.edu/plants/mertensia-virginica/",
+     "fields": [
+      "zones",
+      "height_m",
+      "bloom season",
+      "colors"
+     ]
+    },
+    {
+     "ref": "lbj",
+     "url": "https://www.wildflower.org/plants/result.php?id_plant=MEVI3",
+     "fields": [
+      "bloom months",
+      "size notes"
+     ]
+    }
+   ]
+  },
+  {
+   "id": 18,
+   "key": "large_flowered_trillium",
+   "common": "Large-flowered trillium",
+   "latin": "Trillium grandiflorum",
+   "usda_symbol": "TRGR4",
+   "group": "wildflower",
+   "form": "trillium",
+   "duration": "perennial",
+   "native": true,
+   "invasive": false,
+   "zones": [
+    4,
+    8.5
+   ],
+   "height_m": [
+    0.3,
+    0.45
+   ],
+   "spread_m": [
+    0.2,
+    0.3
+   ],
+   "habitats": [
+    "woodland"
+   ],
+   "abundance": 2,
+   "leaf": {
+    "shape": "ovate",
+    "length_m": 0.14,
+    "width": 0.7,
+    "arrangement": "whorl",
+    "whorl": 3
+   },
+   "flower": {
+    "type": "cup",
+    "size_m": 0.09,
+    "petals": 3,
+    "center": "#f0e060"
+   },
+   "seedhead": {
+    "type": "berry",
+    "color": "#7a2a2a"
+   },
+   "colors": {
+    "spring": "#6f8f50",
+    "summer": "#4f6e3a",
+    "fall": [
+     "#9a8a50",
+     "#7a6a40"
+    ],
+    "winter": "#5a4a38",
+    "flower": "#f6f4ee",
+    "flower_variants": [
+     "#f6f4ee",
+     "#f1e4ea"
+    ],
+    "age": "#e0a8c0"
+   },
+   "pheno": {
+    "bud": 80,
+    "leaf": 100,
+    "flower": [
+     105,
+     130
+    ],
+    "seed": [
+     150,
+     200
+    ],
+    "color": 185,
+    "peak": 205,
+    "drop": 220,
+    "winter": "gone",
+    "ephemeral": true
+   },
+   "note": "three leaves, three big white petals that fade pink; Blue Ridge woods in late April",
+   "estimates": [
+    "height_m",
+    "pheno"
+   ],
+   "sources": [
+    {
+     "ref": "usda",
+     "url": "https://plants.usda.gov/plant-profile/TRGR4",
+     "symbol": "TRGR4",
+     "fields": [
+      "native",
+      "duration",
+      "group"
+     ]
+    },
+    {
+     "ref": "ncsu",
+     "url": "https://plants.ces.ncsu.edu/plants/trillium-grandiflorum/",
+     "fields": [
+      "zones",
+      "height_m",
+      "bloom season",
+      "colors"
+     ]
+    },
+    {
+     "ref": "lbj",
+     "url": "https://www.wildflower.org/plants/result.php?id_plant=TRGR4",
+     "fields": [
+      "bloom months",
+      "size notes"
+     ]
+    }
+   ]
+  },
+  {
+   "id": 19,
+   "key": "mayapple",
+   "common": "Mayapple",
+   "latin": "Podophyllum peltatum",
+   "usda_symbol": "POPE",
+   "group": "wildflower",
+   "form": "umbrella",
+   "duration": "perennial",
+   "native": true,
+   "invasive": false,
+   "zones": [
+    3,
+    8.5
+   ],
+   "height_m": [
+    0.3,
+    0.45
+   ],
+   "spread_m": [
+    0.3,
+    0.4
+   ],
+   "habitats": [
+    "woodland",
+    "woodland_edge"
+   ],
+   "abundance": 4,
+   "leaf": {
+    "shape": "peltate",
+    "length_m": 0.3,
+    "arrangement": "basal",
+    "lobes": 7
+   },
+   "flower": {
+    "type": "cup",
+    "size_m": 0.05,
+    "petals": 6,
+    "center": "#e8d27a",
+    "under": true
+   },
+   "seedhead": {
+    "type": "berry",
+    "color": "#d8c050"
+   },
+   "colors": {
+    "spring": "#7c9a4a",
+    "summer": "#5a7a38",
+    "fall": [
+     "#b8a04a",
+     "#8a7a40"
+    ],
+    "winter": "#5a4a38",
+    "flower": "#f4f2ea"
+   },
+   "pheno": {
+    "bud": 85,
+    "leaf": 105,
+    "flower": [
+     112,
+     135
+    ],
+    "seed": [
+     160,
+     210
+    ],
+    "color": 175,
+    "peak": 195,
+    "drop": 210,
+    "winter": "gone",
+    "ephemeral": true
+   },
+   "note": "colonies of green umbrellas; one white flower hides under the leaves; yellowing by July",
+   "estimates": [
+    "pheno"
+   ],
+   "sources": [
+    {
+     "ref": "usda",
+     "url": "https://plants.usda.gov/plant-profile/POPE",
+     "symbol": "POPE",
+     "fields": [
+      "native",
+      "duration",
+      "group"
+     ]
+    },
+    {
+     "ref": "ncsu",
+     "url": "https://plants.ces.ncsu.edu/plants/podophyllum-peltatum/",
+     "fields": [
+      "zones",
+      "height_m",
+      "bloom season",
+      "colors"
+     ]
+    },
+    {
+     "ref": "lbj",
+     "url": "https://www.wildflower.org/plants/result.php?id_plant=POPE",
+     "fields": [
+      "bloom months",
+      "size notes"
+     ]
+    }
+   ]
+  },
+  {
+   "id": 20,
+   "key": "bloodroot",
+   "common": "Bloodroot",
+   "latin": "Sanguinaria canadensis",
+   "usda_symbol": "SACA13",
+   "group": "wildflower",
+   "form": "rosette",
+   "duration": "perennial",
+   "native": true,
+   "invasive": false,
+   "zones": [
+    3,
+    8.5
+   ],
+   "height_m": [
+    0.15,
+    0.3
+   ],
+   "spread_m": [
+    0.15,
+    0.25
+   ],
+   "habitats": [
+    "woodland"
+   ],
+   "abundance": 2,
+   "leaf": {
+    "shape": "lobed",
+    "length_m": 0.12,
+    "arrangement": "basal",
+    "glaucous": true,
+    "count": [
+     1,
+     1
+    ],
+    "clasp": true
+   },
+   "flower": {
+    "type": "cup",
+    "size_m": 0.04,
+    "petals": 9,
+    "center": "#f0d040",
+    "scapes": [
+     1,
+     1
+    ]
+   },
+   "seedhead": {
+    "type": "capsule",
+    "color": "#7a8a50"
+   },
+   "colors": {
+    "spring": "#8aa08a",
+    "summer": "#6f8a6a",
+    "fall": [
+     "#a09a60",
+     "#7a7048"
+    ],
+    "winter": "#5a4a38",
+    "flower": "#f8f7f2"
+   },
+   "pheno": {
+    "bud": 70,
+    "leaf": 100,
+    "flower": [
+     72,
+     95
+    ],
+    "seed": [
+     100,
+     140
+    ],
+    "color": 200,
+    "peak": 225,
+    "drop": 245,
+    "winter": "gone",
+    "ephemeral": true
+   },
+   "note": "one white star flower in March held up inside a wrapped, lobed gray-green leaf",
+   "estimates": [
+    "zones",
+    "height_m",
+    "pheno"
+   ],
+   "sources": [
+    {
+     "ref": "usda",
+     "url": "https://plants.usda.gov/plant-profile/SACA13",
+     "symbol": "SACA13",
+     "fields": [
+      "native",
+      "duration",
+      "group"
+     ]
+    },
+    {
+     "ref": "ncsu",
+     "url": "https://plants.ces.ncsu.edu/plants/sanguinaria-canadensis/",
+     "fields": [
+      "zones",
+      "height_m",
+      "bloom season",
+      "colors"
+     ]
+    },
+    {
+     "ref": "lbj",
+     "url": "https://www.wildflower.org/plants/result.php?id_plant=SACA13",
+     "fields": [
+      "bloom months",
+      "size notes"
+     ]
+    }
+   ]
+  },
+  {
+   "id": 21,
+   "key": "common_blue_violet",
+   "common": "Common blue violet",
+   "latin": "Viola sororia",
+   "usda_symbol": "VISO",
+   "group": "wildflower",
+   "form": "rosette",
+   "duration": "perennial",
+   "native": true,
+   "invasive": false,
+   "zones": [
+    3,
+    7.5
+   ],
+   "height_m": [
+    0.15,
+    0.25
+   ],
+   "spread_m": [
+    0.15,
+    0.3
+   ],
+   "habitats": [
+    "lawn",
+    "woodland",
+    "woodland_edge"
+   ],
+   "abundance": 4,
+   "leaf": {
+    "shape": "heart",
+    "length_m": 0.07,
+    "arrangement": "basal",
+    "count": [
+     5,
+     10
+    ]
+   },
+   "flower": {
+    "type": "violet",
+    "size_m": 0.03,
+    "petals": 5,
+    "center": "#f4f0f0",
+    "scapes": [
+     2,
+     6
+    ]
+   },
+   "seedhead": {
+    "type": "capsule",
+    "color": "#6a7a4a"
+   },
+   "colors": {
+    "spring": "#6a8f45",
+    "summer": "#4f7535",
+    "fall": [
+     "#8a8a4a",
+     "#6a6a40"
+    ],
+    "winter": "#5a5a3a",
+    "flower": "#6a4fc0",
+    "flower_variants": [
+     "#6a4fc0",
+     "#7a5ad0",
+     "#d8d4ec"
+    ]
+   },
+   "pheno": {
+    "bud": 70,
+    "leaf": 95,
+    "flower": [
+     90,
+     130
+    ],
+    "seed": [
+     130,
+     200
+    ],
+    "color": 290,
+    "peak": 310,
+    "drop": 330,
+    "winter": "gone"
+   },
+   "note": "heart-shaped leaves, purple (sometimes white) five-petal flowers in lawns in April",
+   "estimates": [
+    "pheno"
+   ],
+   "sources": [
+    {
+     "ref": "usda",
+     "url": "https://plants.usda.gov/plant-profile/VISO",
+     "symbol": "VISO",
+     "fields": [
+      "native",
+      "duration",
+      "group"
+     ]
+    },
+    {
+     "ref": "ncsu",
+     "url": "https://plants.ces.ncsu.edu/plants/viola-sororia/",
+     "fields": [
+      "zones",
+      "height_m",
+      "bloom season",
+      "colors"
+     ]
+    },
+    {
+     "ref": "lbj",
+     "url": "https://www.wildflower.org/plants/result.php?id_plant=VISO",
+     "fields": [
+      "bloom months",
+      "size notes"
+     ]
+    }
+   ]
+  },
+  {
+   "id": 22,
+   "key": "christmas_fern",
+   "common": "Christmas fern",
+   "latin": "Polystichum acrostichoides",
+   "usda_symbol": "POAC4",
+   "group": "fern",
+   "form": "fern",
+   "duration": "perennial",
+   "native": true,
+   "invasive": false,
+   "zones": [
+    3,
+    9.5
+   ],
+   "height_m": [
+    0.45,
+    0.6
+   ],
+   "spread_m": [
+    0.5,
+    0.8
+   ],
+   "habitats": [
+    "woodland",
+    "woodland_edge"
+   ],
+   "abundance": 4,
+   "leaf": {
+    "shape": "frond",
+    "length_m": 0.5,
+    "pinna": "auricled",
+    "fronds": [
+     8,
+     16
+    ],
+    "vase": 0.55
+   },
+   "flower": {
+    "type": "none"
+   },
+   "seedhead": {
+    "type": "none"
+   },
+   "colors": {
+    "spring": "#9ab85a",
+    "summer": "#2f5428",
+    "fall": [
+     "#2f5428",
+     "#3a5a2c"
+    ],
+    "winter": "#3a5530",
+    "flower": "#2f5428"
+   },
+   "pheno": {
+    "bud": 100,
+    "leaf": 135,
+    "color": 330,
+    "peak": 360,
+    "drop": 365,
+    "winter": "evergreen",
+    "flop": 0.6
+   },
+   "note": "leathery evergreen fronds that lie flat in winter; stocking-shaped pinnae",
+   "estimates": [
+    "pheno"
+   ],
+   "sources": [
+    {
+     "ref": "usda",
+     "url": "https://plants.usda.gov/plant-profile/POAC4",
+     "symbol": "POAC4",
+     "fields": [
+      "native",
+      "duration",
+      "group"
+     ]
+    },
+    {
+     "ref": "ncsu",
+     "url": "https://plants.ces.ncsu.edu/plants/polystichum-acrostichoides/",
+     "fields": [
+      "zones",
+      "height_m",
+      "bloom season",
+      "colors"
+     ]
+    },
+    {
+     "ref": "lbj",
+     "url": "https://www.wildflower.org/plants/result.php?id_plant=POAC4",
+     "fields": [
+      "bloom months",
+      "size notes"
+     ]
+    }
+   ]
+  },
+  {
+   "id": 23,
+   "key": "cinnamon_fern",
+   "common": "Cinnamon fern",
+   "latin": "Osmundastrum cinnamomeum",
+   "usda_symbol": "OSCI",
+   "group": "fern",
+   "form": "fern",
+   "duration": "perennial",
+   "native": true,
+   "invasive": false,
+   "zones": [
+    4,
+    9.5
+   ],
+   "height_m": [
+    0.6,
+    1.5
+   ],
+   "spread_m": [
+    0.6,
+    1.0
+   ],
+   "habitats": [
+    "wetland",
+    "woodland"
+   ],
+   "abundance": 2,
+   "leaf": {
+    "shape": "frond",
+    "length_m": 1.0,
+    "pinna": "lobed",
+    "fronds": [
+     6,
+     12
+    ],
+    "vase": 0.35,
+    "fertile": true
+   },
+   "flower": {
+    "type": "fertile",
+    "color": "#9a5a32"
+   },
+   "seedhead": {
+    "type": "none"
+   },
+   "colors": {
+    "spring": "#a8c070",
+    "summer": "#4c7032",
+    "fall": [
+     "#c8a040",
+     "#b07a30"
+    ],
+    "winter": "#8a6a40",
+    "flower": "#9a5a32"
+   },
+   "pheno": {
+    "bud": 95,
+    "leaf": 140,
+    "flower": [
+     110,
+     160
+    ],
+    "color": 270,
+    "peak": 290,
+    "drop": 305,
+    "winter": "gone"
+   },
+   "note": "big upright vase of fronds with cinnamon-brown fertile wands in the middle in spring; golden in fall",
+   "estimates": [
+    "pheno"
+   ],
+   "sources": [
+    {
+     "ref": "usda",
+     "url": "https://plants.usda.gov/plant-profile/OSCI",
+     "symbol": "OSCI",
+     "fields": [
+      "native",
+      "duration",
+      "group"
+     ]
+    },
+    {
+     "ref": "ncsu",
+     "url": "https://plants.ces.ncsu.edu/plants/osmundastrum-cinnamomeum/",
+     "fields": [
+      "zones",
+      "height_m",
+      "bloom season",
+      "colors"
+     ]
+    }
+   ]
+  },
+  {
+   "id": 24,
+   "key": "hay_scented_fern",
+   "common": "Hay-scented fern",
+   "latin": "Dennstaedtia punctilobula",
+   "usda_symbol": "DEPU2",
+   "group": "fern",
+   "form": "fern",
+   "duration": "perennial",
+   "native": true,
+   "invasive": false,
+   "zones": [
+    3,
+    8.5
+   ],
+   "height_m": [
+    0.3,
+    0.6
+   ],
+   "spread_m": [
+    0.3,
+    0.6
+   ],
+   "habitats": [
+    "woodland",
+    "woodland_edge"
+   ],
+   "abundance": 4,
+   "leaf": {
+    "shape": "frond",
+    "length_m": 0.5,
+    "pinna": "lacy",
+    "fronds": [
+     5,
+     10
+    ],
+    "vase": 0.95,
+    "colony": true
+   },
+   "flower": {
+    "type": "none"
+   },
+   "seedhead": {
+    "type": "none"
+   },
+   "colors": {
+    "spring": "#a8c870",
+    "summer": "#7aa048",
+    "fall": [
+     "#d6c890",
+     "#b8a070"
+    ],
+    "winter": "#a89070",
+    "flower": "#7aa048"
+   },
+   "pheno": {
+    "bud": 110,
+    "leaf": 150,
+    "color": 265,
+    "peak": 285,
+    "drop": 300,
+    "persist": 330,
+    "winter": "stalk"
+   },
+   "note": "soft lacy yellow-green fronds carpeting woods; pale tan early in fall",
+   "estimates": [
+    "pheno"
+   ],
+   "sources": [
+    {
+     "ref": "usda",
+     "url": "https://plants.usda.gov/plant-profile/DEPU2",
+     "symbol": "DEPU2",
+     "fields": [
+      "native",
+      "duration",
+      "group"
+     ]
+    },
+    {
+     "ref": "ncsu",
+     "url": "https://plants.ces.ncsu.edu/plants/dennstaedtia-punctilobula/",
+     "fields": [
+      "zones",
+      "height_m",
+      "bloom season",
+      "colors"
+     ]
+    },
+    {
+     "ref": "lbj",
+     "url": "https://www.wildflower.org/plants/result.php?id_plant=DEPU2",
+     "fields": [
+      "bloom months",
+      "size notes"
+     ]
+    }
+   ]
+  },
+  {
+   "id": 25,
+   "key": "dandelion",
+   "common": "Dandelion",
+   "latin": "Taraxacum officinale",
+   "usda_symbol": "TAOF",
+   "group": "weed",
+   "form": "rosette",
+   "duration": "perennial",
+   "native": false,
+   "invasive": false,
+   "zones": [
+    3,
+    10.5
+   ],
+   "height_m": [
+    0.05,
+    0.3
+   ],
+   "spread_m": [
+    0.15,
+    0.3
+   ],
+   "habitats": [
+    "lawn",
+    "roadside",
+    "meadow"
+   ],
+   "abundance": 5,
+   "leaf": {
+    "shape": "toothed",
+    "length_m": 0.15,
+    "arrangement": "basal",
+    "count": [
+     8,
+     16
+    ]
+   },
+   "flower": {
+    "type": "ray",
+    "size_m": 0.04,
+    "petals": 40,
+    "droop": 0.0,
+    "center": "#f0b010",
+    "cone": 0.0,
+    "scapes": [
+     1,
+     5
+    ],
+    "florets": true
+   },
+   "seedhead": {
+    "type": "puff",
+    "color": "#f2f0ea",
+    "particle": "pappus"
+   },
+   "colors": {
+    "spring": "#6a9a3a",
+    "summer": "#5a8a35",
+    "fall": [
+     "#5a8a35",
+     "#5a7a35"
+    ],
+    "winter": "#4f6a35",
+    "flower": "#f6c81a"
+   },
+   "pheno": {
+    "bud": 60,
+    "leaf": 95,
+    "flower": [
+     80,
+     145
+    ],
+    "rebloom": [
+     255,
+     310,
+     0.35
+    ],
+    "seed": [
+     95,
+     160
+    ],
+    "release": [
+     100,
+     170
+    ],
+    "color": 340,
+    "peak": 360,
+    "drop": 365,
+    "winter": "rosette"
+   },
+   "note": "non-native; yellow heads in April lawns, round white seed clocks that blow away",
+   "estimates": [
+    "zones",
+    "pheno"
+   ],
+   "sources": [
+    {
+     "ref": "usda",
+     "url": "https://plants.usda.gov/plant-profile/TAOF",
+     "symbol": "TAOF",
+     "fields": [
+      "native",
+      "duration",
+      "group"
+     ]
+    },
+    {
+     "ref": "ncsu",
+     "url": "https://plants.ces.ncsu.edu/plants/taraxacum-officinale/",
+     "fields": [
+      "zones",
+      "height_m",
+      "bloom season",
+      "colors"
+     ]
+    }
+   ]
+  },
+  {
+   "id": 26,
+   "key": "white_clover",
+   "common": "White clover",
+   "latin": "Trifolium repens",
+   "usda_symbol": "TRRE3",
+   "group": "weed",
+   "form": "creeping",
+   "duration": "perennial",
+   "native": false,
+   "invasive": false,
+   "zones": [
+    3,
+    10.5
+   ],
+   "height_m": [
+    0.1,
+    0.15
+   ],
+   "spread_m": [
+    0.3,
+    0.6
+   ],
+   "habitats": [
+    "lawn",
+    "roadside"
+   ],
+   "abundance": 5,
+   "leaf": {
+    "shape": "trifoliate",
+    "length_m": 0.02,
+    "arrangement": "basal",
+    "count": [
+     14,
+     30
+    ],
+    "chevron": true
+   },
+   "flower": {
+    "type": "head",
+    "size_m": 0.02,
+    "heads": [
+     2,
+     8
+    ],
+    "globe": true
+   },
+   "seedhead": {
+    "type": "head",
+    "color": "#9a8060"
+   },
+   "colors": {
+    "spring": "#5a8a3a",
+    "summer": "#4c7a32",
+    "fall": [
+     "#4c7a32",
+     "#557535"
+    ],
+    "winter": "#4f6a38",
+    "flower": "#f2efe6"
+   },
+   "pheno": {
+    "bud": 75,
+    "leaf": 110,
+    "flower": [
+     125,
+     260
+    ],
+    "seed": [
+     150,
+     280
+    ],
+    "color": 330,
+    "peak": 355,
+    "drop": 365,
+    "winter": "rosette"
+   },
+   "note": "non-native; three-leaflet mats with round white flower heads all summer",
+   "estimates": [
+    "pheno"
+   ],
+   "sources": [
+    {
+     "ref": "usda",
+     "url": "https://plants.usda.gov/plant-profile/TRRE3",
+     "symbol": "TRRE3",
+     "fields": [
+      "native",
+      "duration",
+      "group"
+     ]
+    },
+    {
+     "ref": "ncsu",
+     "url": "https://plants.ces.ncsu.edu/plants/trifolium-repens/",
+     "fields": [
+      "zones",
+      "height_m",
+      "bloom season",
+      "colors"
+     ]
+    }
+   ]
+  },
+  {
+   "id": 27,
+   "key": "broadleaf_plantain",
+   "common": "Broadleaf plantain",
+   "latin": "Plantago major",
+   "usda_symbol": "PLMA2",
+   "group": "weed",
+   "form": "rosette",
+   "duration": "perennial",
+   "native": false,
+   "invasive": false,
+   "zones": [
+    3,
+    12.5
+   ],
+   "height_m": [
+    0.1,
+    0.3
+   ],
+   "spread_m": [
+    0.15,
+    0.3
+   ],
+   "habitats": [
+    "lawn",
+    "roadside"
+   ],
+   "abundance": 4,
+   "leaf": {
+    "shape": "ovate",
+    "length_m": 0.12,
+    "width": 0.6,
+    "arrangement": "basal",
+    "count": [
+     5,
+     10
+    ],
+    "ribbed": true
+   },
+   "flower": {
+    "type": "rat_tail",
+    "size_m": 0.15,
+    "scapes": [
+     2,
+     6
+    ]
+   },
+   "seedhead": {
+    "type": "rat_tail",
+    "color": "#6a5a3a"
+   },
+   "colors": {
+    "spring": "#6a8f40",
+    "summer": "#557a38",
+    "fall": [
+     "#557a38",
+     "#6a6a38"
+    ],
+    "winter": "#4f6035",
+    "flower": "#8a9a5a"
+   },
+   "pheno": {
+    "bud": 85,
+    "leaf": 130,
+    "flower": [
+     160,
+     260
+    ],
+    "seed": [
+     190,
+     290
+    ],
+    "color": 320,
+    "peak": 345,
+    "drop": 360,
+    "winter": "rosette"
+   },
+   "note": "non-native; flat rosette of broad ribbed leaves with thin rat-tail seed spikes",
+   "estimates": [
+    "height_m",
+    "pheno"
+   ],
+   "sources": [
+    {
+     "ref": "usda",
+     "url": "https://plants.usda.gov/plant-profile/PLMA2",
+     "symbol": "PLMA2",
+     "fields": [
+      "native",
+      "duration",
+      "group"
+     ]
+    },
+    {
+     "ref": "ncsu",
+     "url": "https://plants.ces.ncsu.edu/plants/plantago-major/",
+     "fields": [
+      "zones",
+      "height_m",
+      "bloom season",
+      "colors"
+     ]
+    }
+   ]
+  },
+  {
+   "id": 28,
+   "key": "wild_onion",
+   "common": "Wild onion",
+   "latin": "Allium canadense",
+   "usda_symbol": "ALCA3",
+   "group": "weed",
+   "form": "clump",
+   "duration": "perennial",
+   "native": true,
+   "invasive": false,
+   "zones": [
+    4,
+    8.5
+   ],
+   "height_m": [
+    0.2,
+    0.45
+   ],
+   "spread_m": [
+    0.05,
+    0.15
+   ],
+   "habitats": [
+    "lawn",
+    "meadow",
+    "woodland_edge",
+    "roadside"
+   ],
+   "abundance": 3,
+   "leaf": {
+    "shape": "rush",
+    "length_m": 0.3,
+    "blades": [
+     3,
+     7
+    ],
+    "arch": 0.25
+   },
+   "flower": {
+    "type": "umbel",
+    "size_m": 0.04,
+    "dome": 0.9,
+    "bulbils": true,
+    "heads": [
+     1,
+     1
+    ],
+    "scape": true
+   },
+   "seedhead": {
+    "type": "bulbils",
+    "color": "#8a6a6a"
+   },
+   "colors": {
+    "spring": "#6a9a4a",
+    "summer": "#8a9a5a",
+    "fall": [
+     "#9a8a5a",
+     "#7a6a48"
+    ],
+    "winter": "#5f8a45",
+    "flower": "#e6c2dc"
+   },
+   "pheno": {
+    "bud": 60,
+    "leaf": 100,
+    "flower": [
+     135,
+     165
+    ],
+    "seed": [
+     160,
+     185
+    ],
+    "color": 170,
+    "peak": 180,
+    "drop": 190,
+    "regrow": 290,
+    "winter": "rosette"
+   },
+   "note": "grassy hollow leaves that stand above a winter lawn; pink-white star umbels with bulblets in May",
+   "estimates": [
+    "pheno"
+   ],
+   "sources": [
+    {
+     "ref": "usda",
+     "url": "https://plants.usda.gov/plant-profile/ALCA3",
+     "symbol": "ALCA3",
+     "fields": [
+      "native",
+      "duration",
+      "group"
+     ]
+    },
+    {
+     "ref": "ncsu",
+     "url": "https://plants.ces.ncsu.edu/plants/allium-canadense/",
+     "fields": [
+      "zones",
+      "height_m",
+      "bloom season",
+      "colors"
+     ]
+    },
+    {
+     "ref": "lbj",
+     "url": "https://www.wildflower.org/plants/result.php?id_plant=ALCA3",
+     "fields": [
+      "bloom months",
+      "size notes"
+     ]
+    }
+   ]
+  },
+  {
+   "id": 29,
+   "key": "broadleaf_cattail",
+   "common": "Broadleaf cattail",
+   "latin": "Typha latifolia",
+   "usda_symbol": "TYLA",
+   "group": "rush",
+   "form": "clump",
+   "duration": "perennial",
+   "native": true,
+   "invasive": false,
+   "zones": [
+    3,
+    10.5
+   ],
+   "height_m": [
+    1.5,
+    3.0
+   ],
+   "spread_m": [
+    0.5,
+    1.0
+   ],
+   "habitats": [
+    "wetland"
+   ],
+   "abundance": 5,
+   "leaf": {
+    "shape": "blade",
+    "length_m": 2.0,
+    "width_m": 0.022,
+    "blades": [
+     8,
+     14
+    ],
+    "arch": 0.25,
+    "upright": 0.85
+   },
+   "flower": {
+    "type": "cattail",
+    "size_m": 0.18,
+    "heads": [
+     1,
+     3
+    ],
+    "scape": true,
+    "pollen": "#c8a840"
+   },
+   "seedhead": {
+    "type": "cattail",
+    "color": "#5a3a22",
+    "particle": "fluff"
+   },
+   "colors": {
+    "spring": "#7a9a50",
+    "summer": "#55753a",
+    "fall": [
+     "#9a8a50",
+     "#8a7a50"
+    ],
+    "winter": "#b0a07a",
+    "flower": "#6a5a30"
+   },
+   "pheno": {
+    "bud": 95,
+    "leaf": 150,
+    "flower": [
+     155,
+     185
+    ],
+    "seed": [
+     190,
+     340
+    ],
+    "release": [
+     320,
+     110
+    ],
+    "color": 270,
+    "peak": 300,
+    "drop": 330,
+    "persist": 120,
+    "winter": "stalk"
+   },
+   "note": "tall flat blades and brown sausage heads that split into fluff over winter",
+   "estimates": [
+    "pheno"
+   ],
+   "sources": [
+    {
+     "ref": "usda",
+     "url": "https://plants.usda.gov/plant-profile/TYLA",
+     "symbol": "TYLA",
+     "fields": [
+      "native",
+      "duration",
+      "group"
+     ]
+    },
+    {
+     "ref": "ncsu",
+     "url": "https://plants.ces.ncsu.edu/plants/typha-latifolia/",
+     "fields": [
+      "zones",
+      "height_m",
+      "bloom season",
+      "colors"
+     ]
+    },
+    {
+     "ref": "lbj",
+     "url": "https://www.wildflower.org/plants/result.php?id_plant=TYLA",
+     "fields": [
+      "bloom months",
+      "size notes"
+     ]
+    }
+   ]
+  },
+  {
+   "id": 30,
+   "key": "soft_rush",
+   "common": "Soft rush",
+   "latin": "Juncus effusus",
+   "usda_symbol": "JUEF",
+   "group": "rush",
+   "form": "clump",
+   "duration": "perennial",
+   "native": true,
+   "invasive": false,
+   "zones": [
+    4,
+    9.5
+   ],
+   "height_m": [
+    0.3,
+    1.0
+   ],
+   "spread_m": [
+    0.3,
+    0.6
+   ],
+   "habitats": [
+    "wetland",
+    "meadow"
+   ],
+   "abundance": 4,
+   "leaf": {
+    "shape": "rush",
+    "length_m": 0.8,
+    "blades": [
+     30,
+     60
+    ],
+    "arch": 0.2,
+    "upright": 0.8
+   },
+   "flower": {
+    "type": "rush_tuft",
+    "size_m": 0.04,
+    "color": "#8a7a48",
+    "heads": [
+     3,
+     10
+    ]
+   },
+   "seedhead": {
+    "type": "rush_tuft",
+    "color": "#6a5034"
+   },
+   "colors": {
+    "spring": "#6a9a48",
+    "summer": "#4f8038",
+    "fall": [
+     "#5a8038",
+     "#6a7a3c"
+    ],
+    "winter": "#6a7a48",
+    "flower": "#9a8a50"
+   },
+   "pheno": {
+    "bud": 80,
+    "leaf": 140,
+    "flower": [
+     165,
+     210
+    ],
+    "seed": [
+     210,
+     300
+    ],
+    "color": 310,
+    "peak": 340,
+    "drop": 365,
+    "winter": "evergreen"
+   },
+   "note": "dense fountain of round green stems with brown tufts poking out the side; green most of winter",
+   "estimates": [
+    "pheno"
+   ],
+   "sources": [
+    {
+     "ref": "usda",
+     "url": "https://plants.usda.gov/plant-profile/JUEF",
+     "symbol": "JUEF",
+     "fields": [
+      "native",
+      "duration",
+      "group"
+     ]
+    },
+    {
+     "ref": "ncsu",
+     "url": "https://plants.ces.ncsu.edu/plants/juncus-effusus/",
+     "fields": [
+      "zones",
+      "height_m",
+      "bloom season",
+      "colors"
+     ]
+    },
+    {
+     "ref": "lbj",
+     "url": "https://www.wildflower.org/plants/result.php?id_plant=JUEF",
+     "fields": [
+      "bloom months",
+      "size notes"
+     ]
+    }
+   ]
+  },
+  {
+   "id": 31,
+   "key": "little_bluestem",
+   "common": "Little bluestem",
+   "latin": "Schizachyrium scoparium",
+   "usda_symbol": "SCSC",
+   "group": "grass",
+   "form": "clump",
+   "duration": "perennial",
+   "native": true,
+   "invasive": false,
+   "zones": [
+    3,
+    9.5
+   ],
+   "height_m": [
+    0.6,
+    1.2
+   ],
+   "spread_m": [
+    0.3,
+    0.6
+   ],
+   "habitats": [
+    "meadow",
+    "roadside"
+   ],
+   "abundance": 4,
+   "leaf": {
+    "shape": "blade",
+    "length_m": 0.5,
+    "width_m": 0.005,
+    "blades": [
+     25,
+     45
+    ],
+    "arch": 0.35,
+    "upright": 0.7
+   },
+   "flower": {
+    "type": "panicle",
+    "size_m": 0.08,
+    "heads": [
+     8,
+     18
+    ],
+    "fluffy": true
+   },
+   "seedhead": {
+    "type": "panicle",
+    "color": "#e0dad0",
+    "fluffy": true
+   },
+   "colors": {
+    "spring": "#7a9a8a",
+    "summer": "#6a8a88",
+    "fall": [
+     "#b06a3a",
+     "#a05a38"
+    ],
+    "winter": "#b0683e",
+    "flower": "#8a5a7a"
+   },
+   "pheno": {
+    "bud": 105,
+    "leaf": 170,
+    "flower": [
+     215,
+     260
+    ],
+    "seed": [
+     255,
+     320
+    ],
+    "color": 270,
+    "peak": 300,
+    "drop": 400,
+    "persist": 110,
+    "winter": "stalk"
+   },
+   "note": "blue-green summer clumps turning copper-orange in fall and holding the color all winter",
+   "estimates": [
+    "pheno"
+   ],
+   "sources": [
+    {
+     "ref": "usda",
+     "url": "https://plants.usda.gov/plant-profile/SCSC",
+     "symbol": "SCSC",
+     "fields": [
+      "native",
+      "duration",
+      "group"
+     ]
+    },
+    {
+     "ref": "ncsu",
+     "url": "https://plants.ces.ncsu.edu/plants/schizachyrium-scoparium/",
+     "fields": [
+      "zones",
+      "height_m",
+      "bloom season",
+      "colors"
+     ]
+    },
+    {
+     "ref": "lbj",
+     "url": "https://www.wildflower.org/plants/result.php?id_plant=SCSC",
+     "fields": [
+      "bloom months",
+      "size notes"
+     ]
+    }
+   ]
+  },
+  {
+   "id": 32,
+   "key": "switchgrass",
+   "common": "Switchgrass",
+   "latin": "Panicum virgatum",
+   "usda_symbol": "PAVI2",
+   "group": "grass",
+   "form": "clump",
+   "duration": "perennial",
+   "native": true,
+   "invasive": false,
+   "zones": [
+    5,
+    9.5
+   ],
+   "height_m": [
+    0.9,
+    2.1
+   ],
+   "spread_m": [
+    0.6,
+    0.9
+   ],
+   "habitats": [
+    "meadow",
+    "wetland",
+    "roadside",
+    "dune"
+   ],
+   "abundance": 3,
+   "leaf": {
+    "shape": "blade",
+    "length_m": 0.6,
+    "width_m": 0.01,
+    "blades": [
+     18,
+     32
+    ],
+    "arch": 0.4,
+    "upright": 0.75
+   },
+   "flower": {
+    "type": "panicle",
+    "size_m": 0.4,
+    "heads": [
+     5,
+     10
+    ],
+    "airy": true
+   },
+   "seedhead": {
+    "type": "panicle",
+    "color": "#c8b080",
+    "airy": true
+   },
+   "colors": {
+    "spring": "#7a9a60",
+    "summer": "#5a7d48",
+    "fall": [
+     "#c8a848",
+     "#b8904a"
+    ],
+    "winter": "#c0a678",
+    "flower": "#a06a8a"
+   },
+   "pheno": {
+    "bud": 110,
+    "leaf": 170,
+    "flower": [
+     200,
+     250
+    ],
+    "seed": [
+     245,
+     320
+    ],
+    "color": 270,
+    "peak": 295,
+    "drop": 400,
+    "persist": 110,
+    "winter": "stalk"
+   },
+   "note": "tall upright clumps with airy pink-tinged panicles, golden in fall, tan in winter",
+   "estimates": [
+    "pheno"
+   ],
+   "sources": [
+    {
+     "ref": "usda",
+     "url": "https://plants.usda.gov/plant-profile/PAVI2",
+     "symbol": "PAVI2",
+     "fields": [
+      "native",
+      "duration",
+      "group"
+     ]
+    },
+    {
+     "ref": "ncsu",
+     "url": "https://plants.ces.ncsu.edu/plants/panicum-virgatum/",
+     "fields": [
+      "zones",
+      "height_m",
+      "bloom season",
+      "colors"
+     ]
+    },
+    {
+     "ref": "lbj",
+     "url": "https://www.wildflower.org/plants/result.php?id_plant=PAVI2",
+     "fields": [
+      "bloom months",
+      "size notes"
+     ]
+    }
+   ]
+  },
+  {
+   "id": 33,
+   "key": "broomsedge",
+   "common": "Broomsedge",
+   "latin": "Andropogon virginicus",
+   "usda_symbol": "ANVI2",
+   "group": "grass",
+   "form": "clump",
+   "duration": "perennial",
+   "native": true,
+   "invasive": false,
+   "zones": [
+    3,
+    9.5
+   ],
+   "height_m": [
+    0.6,
+    1.2
+   ],
+   "spread_m": [
+    0.3,
+    0.5
+   ],
+   "habitats": [
+    "meadow",
+    "roadside"
+   ],
+   "abundance": 4,
+   "leaf": {
+    "shape": "blade",
+    "length_m": 0.45,
+    "width_m": 0.004,
+    "blades": [
+     20,
+     40
+    ],
+    "arch": 0.25,
+    "upright": 0.85
+   },
+   "flower": {
+    "type": "panicle",
+    "size_m": 0.05,
+    "heads": [
+     10,
+     24
+    ],
+    "fluffy": true,
+    "along": true
+   },
+   "seedhead": {
+    "type": "panicle",
+    "color": "#e8e2d6",
+    "fluffy": true
+   },
+   "colors": {
+    "spring": "#7a9a58",
+    "summer": "#5f8045",
+    "fall": [
+     "#c8843a",
+     "#b87a40"
+    ],
+    "winter": "#c89058",
+    "flower": "#a0a070"
+   },
+   "pheno": {
+    "bud": 115,
+    "leaf": 175,
+    "flower": [
+     245,
+     285
+    ],
+    "seed": [
+     280,
+     335
+    ],
+    "color": 270,
+    "peak": 300,
+    "drop": 400,
+    "persist": 120,
+    "winter": "stalk"
+   },
+   "note": "old-field grass that stands bright orange-tan through a Virginia winter, silvery seed tufts",
+   "estimates": [
+    "pheno"
+   ],
+   "sources": [
+    {
+     "ref": "usda",
+     "url": "https://plants.usda.gov/plant-profile/ANVI2",
+     "symbol": "ANVI2",
+     "fields": [
+      "native",
+      "duration",
+      "group"
+     ]
+    },
+    {
+     "ref": "ncsu",
+     "url": "https://plants.ces.ncsu.edu/plants/andropogon-virginicus/",
+     "fields": [
+      "zones",
+      "height_m",
+      "bloom season",
+      "colors"
+     ]
+    },
+    {
+     "ref": "lbj",
+     "url": "https://www.wildflower.org/plants/result.php?id_plant=ANVI2",
+     "fields": [
+      "bloom months",
+      "size notes"
+     ]
+    }
+   ]
+  },
+  {
+   "id": 34,
+   "key": "virginia_creeper",
+   "common": "Virginia creeper",
+   "latin": "Parthenocissus quinquefolia",
+   "usda_symbol": "PAQU2",
+   "group": "vine",
+   "form": "vine",
+   "duration": "perennial",
+   "native": true,
+   "invasive": false,
+   "zones": [
+    3,
+    10.5
+   ],
+   "height_m": [
+    0.2,
+    12
+   ],
+   "spread_m": [
+    1.0,
+    3.0
+   ],
+   "habitats": [
+    "woodland",
+    "woodland_edge",
+    "roadside"
+   ],
+   "abundance": 4,
+   "leaf": {
+    "shape": "palmate5",
+    "length_m": 0.14,
+    "arrangement": "alternate"
+   },
+   "flower": {
+    "type": "none_small"
+   },
+   "seedhead": {
+    "type": "berries",
+    "color": "#1e2240",
+    "stalk": "#c0304a"
+   },
+   "colors": {
+    "spring": "#9a7a4a",
+    "summer": "#3f6a2e",
+    "fall": [
+     "#c0202a",
+     "#a02a50"
+    ],
+    "winter": "#6a5a48",
+    "flower": "#9aa070"
+   },
+   "pheno": {
+    "bud": 105,
+    "leaf": 130,
+    "flower": [
+     150,
+     175
+    ],
+    "seed": [
+     240,
+     300
+    ],
+    "color": 260,
+    "peak": 280,
+    "drop": 300,
+    "winter": "bare"
+   },
+   "note": "five leaflets, among the first to turn scarlet in fall; blue berries on red stalks",
+   "estimates": [
+    "pheno"
+   ],
+   "sources": [
+    {
+     "ref": "usda",
+     "url": "https://plants.usda.gov/plant-profile/PAQU2",
+     "symbol": "PAQU2",
+     "fields": [
+      "native",
+      "duration",
+      "group"
+     ]
+    },
+    {
+     "ref": "ncsu",
+     "url": "https://plants.ces.ncsu.edu/plants/parthenocissus-quinquefolia/",
+     "fields": [
+      "zones",
+      "height_m",
+      "bloom season",
+      "colors"
+     ]
+    },
+    {
+     "ref": "lbj",
+     "url": "https://www.wildflower.org/plants/result.php?id_plant=PAQU2",
+     "fields": [
+      "bloom months",
+      "size notes"
+     ]
+    }
+   ]
+  },
+  {
+   "id": 35,
+   "key": "poison_ivy",
+   "common": "Poison ivy",
+   "latin": "Toxicodendron radicans",
+   "usda_symbol": "TORA2",
+   "group": "vine",
+   "form": "vine",
+   "duration": "perennial",
+   "native": true,
+   "invasive": false,
+   "zones": [
+    4,
+    10.5
+   ],
+   "height_m": [
+    0.3,
+    15
+   ],
+   "spread_m": [
+    1.0,
+    3.0
+   ],
+   "habitats": [
+    "woodland",
+    "woodland_edge",
+    "roadside",
+    "meadow",
+    "dune"
+   ],
+   "abundance": 4,
+   "leaf": {
+    "shape": "trifoliate",
+    "length_m": 0.13,
+    "arrangement": "alternate",
+    "glossy": true,
+    "notched": true
+   },
+   "flower": {
+    "type": "none_small"
+   },
+   "seedhead": {
+    "type": "berries",
+    "color": "#e6e2c8",
+    "stalk": "#8a7a50"
+   },
+   "colors": {
+    "spring": "#9a5a3a",
+    "summer": "#3f6428",
+    "fall": [
+     "#c8402a",
+     "#e09a30"
+    ],
+    "winter": "#6a5040",
+    "flower": "#c8d090"
+   },
+   "pheno": {
+    "bud": 105,
+    "leaf": 135,
+    "flower": [
+     130,
+     160
+    ],
+    "seed": [
+     230,
+     400
+    ],
+    "color": 265,
+    "peak": 285,
+    "drop": 300,
+    "winter": "bare"
+   },
+   "note": "leaves of three (reddish when new, red-orange-yellow in fall); hairy vines with pale berries in winter",
+   "estimates": [
+    "pheno"
+   ],
+   "sources": [
+    {
+     "ref": "usda",
+     "url": "https://plants.usda.gov/plant-profile/TORA2",
+     "symbol": "TORA2",
+     "fields": [
+      "native",
+      "duration",
+      "group"
+     ]
+    },
+    {
+     "ref": "ncsu",
+     "url": "https://plants.ces.ncsu.edu/plants/toxicodendron-radicans/",
+     "fields": [
+      "zones",
+      "height_m",
+      "bloom season",
+      "colors"
+     ]
+    },
+    {
+     "ref": "lbj",
+     "url": "https://www.wildflower.org/plants/result.php?id_plant=TORA2",
+     "fields": [
+      "bloom months",
+      "size notes"
+     ]
+    }
+   ]
+  },
+  {
+   "id": 36,
+   "key": "trumpet_creeper",
+   "common": "Trumpet creeper",
+   "latin": "Campsis radicans",
+   "usda_symbol": "CARA2",
+   "group": "vine",
+   "form": "vine",
+   "duration": "perennial",
+   "native": true,
+   "invasive": false,
+   "zones": [
+    4,
+    10.5
+   ],
+   "height_m": [
+    0.5,
+    12
+   ],
+   "spread_m": [
+    1.0,
+    3.0
+   ],
+   "habitats": [
+    "woodland_edge",
+    "roadside"
+   ],
+   "abundance": 2,
+   "leaf": {
+    "shape": "pinnate",
+    "length_m": 0.25,
+    "arrangement": "opposite"
+   },
+   "flower": {
+    "type": "trumpet",
+    "size_m": 0.07,
+    "heads": [
+     3,
+     8
+    ],
+    "cluster": true
+   },
+   "seedhead": {
+    "type": "pods",
+    "color": "#6a5a3a"
+   },
+   "colors": {
+    "spring": "#7a9a50",
+    "summer": "#3f6a2e",
+    "fall": [
+     "#c8b040",
+     "#a08a40"
+    ],
+    "winter": "#8a7a60",
+    "flower": "#e0501a"
+   },
+   "pheno": {
+    "bud": 120,
+    "leaf": 150,
+    "flower": [
+     175,
+     245
+    ],
+    "seed": [
+     245,
+     320
+    ],
+    "color": 290,
+    "peak": 305,
+    "drop": 315,
+    "winter": "bare"
+   },
+   "note": "clusters of red-orange trumpets on fences and poles all summer; long bean-like pods",
+   "estimates": [
+    "pheno"
+   ],
+   "sources": [
+    {
+     "ref": "usda",
+     "url": "https://plants.usda.gov/plant-profile/CARA2",
+     "symbol": "CARA2",
+     "fields": [
+      "native",
+      "duration",
+      "group"
+     ]
+    },
+    {
+     "ref": "ncsu",
+     "url": "https://plants.ces.ncsu.edu/plants/campsis-radicans/",
+     "fields": [
+      "zones",
+      "height_m",
+      "bloom season",
+      "colors"
+     ]
+    },
+    {
+     "ref": "lbj",
+     "url": "https://www.wildflower.org/plants/result.php?id_plant=CARA2",
+     "fields": [
+      "bloom months",
+      "size notes"
+     ]
+    }
+   ]
+  },
+  {
+   "id": 37,
+   "key": "japanese_honeysuckle",
+   "common": "Japanese honeysuckle",
+   "latin": "Lonicera japonica",
+   "usda_symbol": "LOJA",
+   "group": "vine",
+   "form": "vine",
+   "duration": "perennial",
+   "native": false,
+   "invasive": "high",
+   "zones": [
+    5,
+    8.5
+   ],
+   "height_m": [
+    0.3,
+    9
+   ],
+   "spread_m": [
+    1.0,
+    3.0
+   ],
+   "habitats": [
+    "woodland_edge",
+    "roadside",
+    "woodland"
+   ],
+   "abundance": 4,
+   "leaf": {
+    "shape": "ovate",
+    "length_m": 0.06,
+    "width": 0.55,
+    "arrangement": "opposite",
+    "dense": true
+   },
+   "flower": {
+    "type": "honeysuckle",
+    "size_m": 0.035,
+    "heads": [
+     8,
+     20
+    ],
+    "pairs": true
+   },
+   "seedhead": {
+    "type": "berries",
+    "color": "#14101a"
+   },
+   "colors": {
+    "spring": "#6a9a48",
+    "summer": "#4a7a38",
+    "fall": [
+     "#4a6a38",
+     "#5a5a40"
+    ],
+    "winter": "#4a5a3a",
+    "flower": "#f6f2e0",
+    "flower_variants": [
+     "#f6f2e0",
+     "#f0dc8a"
+    ]
+   },
+   "pheno": {
+    "bud": 75,
+    "leaf": 100,
+    "flower": [
+     125,
+     175
+    ],
+    "rebloom": [
+     200,
+     270,
+     0.3
+    ],
+    "seed": [
+     260,
+     340
+    ],
+    "color": 330,
+    "peak": 360,
+    "drop": 365,
+    "winter": "evergreen"
+   },
+   "note": "invasive (Virginia DCR: High); white-and-yellow paired flowers in May, holds leaves in winter, smothers edges",
+   "estimates": [
+    "pheno"
+   ],
+   "sources": [
+    {
+     "ref": "usda",
+     "url": "https://plants.usda.gov/plant-profile/LOJA",
+     "symbol": "LOJA",
+     "fields": [
+      "native",
+      "duration",
+      "group"
+     ]
+    },
+    {
+     "ref": "ncsu",
+     "url": "https://plants.ces.ncsu.edu/plants/lonicera-japonica/",
+     "fields": [
+      "zones",
+      "height_m",
+      "bloom season",
+      "colors"
+     ]
+    },
+    {
+     "ref": "va_dcr",
+     "url": "https://www.dcr.virginia.gov/natural-heritage/document/nh-invasive-plant-list-2024.pdf",
+     "fields": [
+      "invasive"
+     ]
+    }
+   ]
+  },
+  {
+   "id": 38,
+   "key": "blanket_flower",
+   "common": "Firewheel (blanket flower)",
+   "latin": "Gaillardia pulchella",
+   "usda_symbol": "GAPU",
+   "group": "wildflower",
+   "form": "upright",
+   "duration": "annual",
+   "native": true,
+   "invasive": false,
+   "zones": [
+    5,
+    9.5
+   ],
+   "height_m": [
+    0.3,
+    0.6
+   ],
+   "spread_m": [
+    0.3,
+    0.6
+   ],
+   "habitats": [
+    "dune",
+    "roadside",
+    "meadow",
+    "garden"
+   ],
+   "abundance": 3,
+   "leaf": {
+    "shape": "lanceolate",
+    "length_m": 0.06,
+    "arrangement": "alternate",
+    "hairy": true
+   },
+   "flower": {
+    "type": "ray",
+    "size_m": 0.055,
+    "petals": 12,
+    "droop": 0.1,
+    "center": "#7a2a1a",
+    "cone": 0.3,
+    "heads": [
+     4,
+     10
+    ],
+    "bicolor": "#f2c018",
+    "tips": true
+   },
+   "seedhead": {
+    "type": "ball",
+    "color": "#5a3a2a"
+   },
+   "colors": {
+    "spring": "#7a9a58",
+    "summer": "#5f8048",
+    "fall": [
+     "#7d6a48",
+     "#5f4c38"
+    ],
+    "winter": "#5a4838",
+    "flower": "#c8301a"
+   },
+   "pheno": {
+    "bud": 100,
+    "leaf": 150,
+    "flower": [
+     150,
+     260
+    ],
+    "seed": [
+     190,
+     300
+    ],
+    "color": 285,
+    "peak": 300,
+    "drop": 310,
+    "winter": "gone"
+   },
+   "note": "red rays tipped yellow around a maroon dome; Gulf and Atlantic dunes and roadsides",
+   "estimates": [
+    "pheno"
+   ],
+   "sources": [
+    {
+     "ref": "usda",
+     "url": "https://plants.usda.gov/plant-profile/GAPU",
+     "symbol": "GAPU",
+     "fields": [
+      "native",
+      "duration",
+      "group"
+     ]
+    },
+    {
+     "ref": "ncsu",
+     "url": "https://plants.ces.ncsu.edu/plants/gaillardia-pulchella/",
+     "fields": [
+      "zones",
+      "height_m",
+      "bloom season",
+      "colors"
+     ]
+    },
+    {
+     "ref": "lbj",
+     "url": "https://www.wildflower.org/plants/result.php?id_plant=GAPU",
+     "fields": [
+      "bloom months",
+      "size notes"
+     ]
+    }
+   ]
+  },
+  {
+   "id": 39,
+   "key": "lanceleaf_coreopsis",
+   "common": "Lanceleaf coreopsis",
+   "latin": "Coreopsis lanceolata",
+   "usda_symbol": "COLA5",
+   "group": "wildflower",
+   "form": "upright",
+   "duration": "perennial",
+   "native": true,
+   "invasive": false,
+   "zones": [
+    4,
+    9.5
+   ],
+   "height_m": [
+    0.3,
+    0.9
+   ],
+   "spread_m": [
+    0.3,
+    0.6
+   ],
+   "habitats": [
+    "roadside",
+    "meadow",
+    "garden",
+    "dune"
+   ],
+   "abundance": 3,
+   "leaf": {
+    "shape": "lanceolate",
+    "length_m": 0.1,
+    "arrangement": "basal"
+   },
+   "flower": {
+    "type": "ray",
+    "size_m": 0.05,
+    "petals": 8,
+    "droop": 0.0,
+    "center": "#e0a010",
+    "cone": 0.05,
+    "heads": [
+     5,
+     12
+    ],
+    "toothed": true,
+    "long_stems": true
+   },
+   "seedhead": {
+    "type": "ball",
+    "color": "#4a3a2a"
+   },
+   "colors": {
+    "spring": "#6a8f45",
+    "summer": "#55783a",
+    "fall": [
+     "#7a7040",
+     "#5a5236"
+    ],
+    "winter": "#4f6035",
+    "flower": "#f4c21a"
+   },
+   "pheno": {
+    "bud": 85,
+    "leaf": 130,
+    "flower": [
+     135,
+     175
+    ],
+    "seed": [
+     170,
+     230
+    ],
+    "color": 280,
+    "peak": 300,
+    "drop": 315,
+    "winter": "rosette"
+   },
+   "note": "bright yellow daisies with toothed rays on long stalks; planted along southern highways",
+   "estimates": [
+    "pheno"
+   ],
+   "sources": [
+    {
+     "ref": "usda",
+     "url": "https://plants.usda.gov/plant-profile/COLA5",
+     "symbol": "COLA5",
+     "fields": [
+      "native",
+      "duration",
+      "group"
+     ]
+    },
+    {
+     "ref": "ncsu",
+     "url": "https://plants.ces.ncsu.edu/plants/coreopsis-lanceolata/",
+     "fields": [
+      "zones",
+      "height_m",
+      "bloom season",
+      "colors"
+     ]
+    },
+    {
+     "ref": "lbj",
+     "url": "https://www.wildflower.org/plants/result.php?id_plant=COLA5",
+     "fields": [
+      "bloom months",
+      "size notes"
+     ]
+    }
+   ]
+  },
+  {
+   "id": 40,
+   "key": "sea_oats",
+   "common": "Sea oats",
+   "latin": "Uniola paniculata",
+   "usda_symbol": "UNPA",
+   "group": "grass",
+   "form": "clump",
+   "duration": "perennial",
+   "native": true,
+   "invasive": false,
+   "zones": [
+    7,
+    11.5
+   ],
+   "height_m": [
+    1.2,
+    1.8
+   ],
+   "spread_m": [
+    0.6,
+    1.0
+   ],
+   "habitats": [
+    "dune"
+   ],
+   "abundance": 5,
+   "leaf": {
+    "shape": "blade",
+    "length_m": 0.6,
+    "width_m": 0.008,
+    "blades": [
+     12,
+     22
+    ],
+    "arch": 0.55,
+    "upright": 0.6
+   },
+   "flower": {
+    "type": "oats",
+    "size_m": 0.3,
+    "heads": [
+     2,
+     5
+    ],
+    "scape": true
+   },
+   "seedhead": {
+    "type": "oats",
+    "color": "#c8a868"
+   },
+   "colors": {
+    "spring": "#8aa070",
+    "summer": "#7a9a68",
+    "fall": [
+     "#a8a070",
+     "#b0a070"
+    ],
+    "winter": "#a89a70",
+    "flower": "#d8d0a8"
+   },
+   "pheno": {
+    "bud": 100,
+    "leaf": 150,
+    "flower": [
+     170,
+     200
+    ],
+    "seed": [
+     200,
+     330
+    ],
+    "color": 290,
+    "peak": 320,
+    "drop": 400,
+    "persist": 120,
+    "winter": "stalk"
+   },
+   "note": "dune grass with arching leaves and nodding flat golden seed heads; dunes from Virginia to Florida",
+   "estimates": [
+    "pheno"
+   ],
+   "sources": [
+    {
+     "ref": "usda",
+     "url": "https://plants.usda.gov/plant-profile/UNPA",
+     "symbol": "UNPA",
+     "fields": [
+      "native",
+      "duration",
+      "group"
+     ]
+    },
+    {
+     "ref": "ncsu",
+     "url": "https://plants.ces.ncsu.edu/plants/uniola-paniculata/",
+     "fields": [
+      "zones",
+      "height_m",
+      "bloom season",
+      "colors"
+     ]
+    },
+    {
+     "ref": "lbj",
+     "url": "https://www.wildflower.org/plants/result.php?id_plant=UNPA",
+     "fields": [
+      "bloom months",
+      "size notes"
+     ]
+    }
+   ]
+  },
+  {
+   "id": 41,
+   "key": "muhly_grass",
+   "common": "Pink muhly grass",
+   "latin": "Muhlenbergia capillaris",
+   "usda_symbol": "MUCA2",
+   "group": "grass",
+   "form": "clump",
+   "duration": "perennial",
+   "native": true,
+   "invasive": false,
+   "zones": [
+    5,
+    9.5
+   ],
+   "height_m": [
+    0.6,
+    0.9
+   ],
+   "spread_m": [
+    0.6,
+    0.9
+   ],
+   "habitats": [
+    "dune",
+    "meadow",
+    "garden",
+    "roadside"
+   ],
+   "abundance": 3,
+   "leaf": {
+    "shape": "blade",
+    "length_m": 0.5,
+    "width_m": 0.002,
+    "blades": [
+     40,
+     70
+    ],
+    "arch": 0.45,
+    "upright": 0.6
+   },
+   "flower": {
+    "type": "haze",
+    "size_m": 0.35,
+    "heads": [
+     20,
+     40
+    ]
+   },
+   "seedhead": {
+    "type": "haze",
+    "color": "#c8b49a"
+   },
+   "colors": {
+    "spring": "#7a9a60",
+    "summer": "#6a8a50",
+    "fall": [
+     "#8a8a60",
+     "#8a7a58"
+    ],
+    "winter": "#a89678",
+    "flower": "#e07ab0"
+   },
+   "pheno": {
+    "bud": 110,
+    "leaf": 170,
+    "flower": [
+     270,
+     305
+    ],
+    "seed": [
+     300,
+     340
+    ],
+    "color": 300,
+    "peak": 320,
+    "drop": 400,
+    "persist": 110,
+    "winter": "stalk"
+   },
+   "note": "fine wiry clumps under a cloud of pink in October; planted along Florida roads and Gulf dunes",
+   "estimates": [
+    "pheno"
+   ],
+   "sources": [
+    {
+     "ref": "usda",
+     "url": "https://plants.usda.gov/plant-profile/MUCA2",
+     "symbol": "MUCA2",
+     "fields": [
+      "native",
+      "duration",
+      "group"
+     ]
+    },
+    {
+     "ref": "ncsu",
+     "url": "https://plants.ces.ncsu.edu/plants/muhlenbergia-capillaris/",
+     "fields": [
+      "zones",
+      "height_m",
+      "bloom season",
+      "colors"
+     ]
+    },
+    {
+     "ref": "lbj",
+     "url": "https://www.wildflower.org/plants/result.php?id_plant=MUCA2",
+     "fields": [
+      "bloom months",
+      "size notes"
+     ]
+    }
+   ]
+  }
+ ]
+}

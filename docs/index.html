@@ -1,0 +1,58 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>AvioWeave Plants demo</title>
+<meta name="description" content="Procedural three.js wildflowers, weeds, ferns, grasses and vines: 41 species through a full year, distance tiers, wind and location seeds.">
+<meta property="og:type" content="website">
+<meta property="og:title" content="AvioWeave Plants">
+<meta property="og:description" content="Procedural three.js wildflowers, weeds, ferns, grasses and vines: 41 species through a full year, distance tiers, wind and location seeds.">
+<meta property="og:url" content="https://avioweave.github.io/plants/docs/">
+<meta property="og:image" content="https://avioweave.github.io/plants/docs/screenshots/meadow-walk.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="brand/favicon.ico" sizes="any">
+<link rel="icon" type="image/png" sizes="32x32" href="brand/favicon-32.png">
+<link rel="apple-touch-icon" href="brand/apple-touch-icon.png">
+<link rel="stylesheet" href="demo.css">
+<script type="importmap">{ "imports": { "three": "./vendor/three.module.min.js", "three/addons/": "./vendor/addons/" } }</script>
+</head>
+<body>
+<main>
+  <canvas id="scene" tabindex="0" aria-label="3D view of the generated plants"></canvas>
+  <p class="nogl" hidden>This browser can't draw 3D (no WebGL 2), so the plants can't be shown.</p>
+  <div id="labels" aria-hidden="true"></div>
+  <output id="stats" class="stats"></output>
+  <p id="help" class="help"></p>
+  <form class="bar" id="bar" onsubmit="return false">
+    <a class="home" href="https://avioweave.github.io/" title="AvioWeave: all libraries and apps"><img src="brand/avioweave-icon-rounded.svg" width="22" height="22" alt="AvioWeave"></a>
+    <strong class="title"><a href="https://github.com/avioweave/plants#readme" title="How to use it">AvioWeave Plants</a></strong>
+    <label>View <select id="view">
+      <option value="gallery">Species by habitat</option>
+      <option value="seasons">One species through the year</option>
+      <option value="species">One plant</option>
+      <option value="scene">Scene (walk / fly)</option>
+    </select></label>
+    <label data-for="seasons species">Species <select id="species"></select></label>
+    <label data-for="gallery scene">Habitat <select id="habitat">
+      <option value="meadow">Meadow</option>
+      <option value="roadside">Roadside</option>
+      <option value="woodland_edge">Woodland edge</option>
+      <option value="wetland">Wetland</option>
+      <option value="lawn">Lawn</option>
+      <option value="dune">Dune (coast)</option>
+      <option value="woodland">Woodland floor</option>
+    </select></label>
+    <label data-for="scene">Camera <select id="cam"><option value="walk">walk</option><option value="fly">fly</option></select></label>
+    <label data-for="gallery species scene">Date <input type="range" id="day" min="1" max="365" step="1" value="190"> <span id="dayOut"></span></label>
+    <label>Zone <select id="zone"></select></label>
+    <label>Wind <input type="range" id="wind" min="0" max="10" step="1" value="3"> <span id="windOut"></span></label>
+    <label data-for="scene" class="chk"><input type="checkbox" id="tWalk" checked> walk</label>
+    <label data-for="scene" class="chk"><input type="checkbox" id="tNear" checked> near</label>
+    <label data-for="scene" class="chk"><input type="checkbox" id="tMid" checked> mid</label>
+    <label data-for="scene" class="chk"><input type="checkbox" id="tSeeds" checked> seeds</label>
+  </form>
+</main>
+<script type="module" src="demo.js"></script>
+</body>
+</html>

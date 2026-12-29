@@ -1,0 +1,1497 @@
+{
+ "black_eyed_susan": {
+  "usda": {
+   "name": "Rudbeckia hirta L.",
+   "common": "blackeyed Susan",
+   "native": [
+    [
+     "AK",
+     "I"
+    ],
+    [
+     "CAN",
+     "N"
+    ],
+    [
+     "L48",
+     "N"
+    ]
+   ],
+   "durations": [
+    "Annual",
+    "Biennial",
+    "Perennial"
+   ],
+   "habits": [
+    "Forb/herb"
+   ]
+  },
+  "ncsu": {
+   "zones": "3a, 3b, 4a, 4b, 5a, 5b, 6a, 6b, 7a, 7b, 8a, 8b",
+   "height": "2 ft. 0 in. - 4 ft. 0 in.",
+   "bloom": "Spring / Summer",
+   "flower_color": "Gold/Yellow / Orange / Red/Burgundy"
+  },
+  "lbj": {
+   "bloom_months": "Jun, Jul, Aug, Sep, Oct",
+   "size_notes": "Up to about 3 feet tall."
+  }
+ },
+ "purple_coneflower": {
+  "usda": {
+   "name": "Echinacea purpurea (L.) Moench",
+   "common": "eastern purple coneflower",
+   "native": [
+    [
+     "CAN",
+     "I"
+    ],
+    [
+     "L48",
+     "N"
+    ]
+   ],
+   "durations": [
+    "Perennial"
+   ],
+   "habits": [
+    "Forb/herb"
+   ]
+  },
+  "ncsu": {
+   "zones": "3a, 3b, 4a, 4b, 5a, 5b, 6a, 6b, 7a, 7b, 8a, 8b",
+   "height": "3 ft. 0 in. - 4 ft. 0 in.",
+   "bloom": "Summer",
+   "flower_color": "Brown/Copper / Gold/Yellow / Orange / Pink"
+  },
+  "lbj": {
+   "bloom_months": "Apr, May, Jun, Jul, Aug, Sep",
+   "size_notes": "Up to about 4 feet tall."
+  }
+ },
+ "queen_annes_lace": {
+  "usda": {
+   "name": "Daucus carota L.",
+   "common": "Queen Anne's lace",
+   "native": [
+    [
+     "CAN",
+     "I"
+    ],
+    [
+     "L48",
+     "I"
+    ],
+    [
+     "PB",
+     "I"
+    ],
+    [
+     "PR",
+     "I"
+    ],
+    [
+     "SPM",
+     "I"
+    ]
+   ],
+   "durations": [
+    "Biennial"
+   ],
+   "habits": [
+    "Forb/herb"
+   ]
+  },
+  "ncsu": {
+   "zones": "4a, 5a, 5b, 6a, 6b, 7a, 7b, 8a, 8b, 9a, 10a, 10b, 11a, 11b",
+   "height": "",
+   "bloom": "Fall / Summer",
+   "flower_color": "Purple/Lavender / White / Umbel"
+  },
+  "lbj": null
+ },
+ "chicory": {
+  "usda": {
+   "name": "Cichorium intybus L.",
+   "common": "chicory",
+   "native": [
+    [
+     "CAN",
+     "I"
+    ],
+    [
+     "L48",
+     "I"
+    ],
+    [
+     "SPM",
+     "I"
+    ]
+   ],
+   "durations": [
+    "Biennial",
+    "Perennial"
+   ],
+   "habits": [
+    "Forb/herb"
+   ]
+  },
+  "ncsu": {
+   "zones": "3a, 3b, 4a, 4b, 5a, 5b, 6a, 6b, 7a, 7b, 8a, 8b",
+   "height": "3 ft. 0 in. - 4 ft. 0 in.",
+   "bloom": "Fall / Summer",
+   "flower_color": "Blue / Head"
+  },
+  "lbj": null
+ },
+ "common_milkweed": {
+  "usda": {
+   "name": "Asclepias syriaca L.",
+   "common": "common milkweed",
+   "native": [
+    [
+     "CAN",
+     "N"
+    ],
+    [
+     "L48",
+     "N"
+    ]
+   ],
+   "durations": [
+    "Perennial"
+   ],
+   "habits": [
+    "Forb/herb"
+   ]
+  },
+  "ncsu": {
+   "zones": "3a, 3b, 4a, 4b, 5a, 5b, 6a, 6b, 7a, 7b, 8a, 8b, 9a, 9b",
+   "height": "3 ft. 0 in. - 5 ft. 0 in.",
+   "bloom": "Summer",
+   "flower_color": "Green / Pink / Purple/Lavender / White"
+  },
+  "lbj": {
+   "bloom_months": "Jun, Jul, Aug",
+   "size_notes": "Typically 3-5 feet (90-150 cm) but can reach 8 feet (240 cm) in ditches and gardens."
+  }
+ },
+ "butterfly_weed": {
+  "usda": {
+   "name": "Asclepias tuberosa L.",
+   "common": "butterfly milkweed",
+   "native": [
+    [
+     "CAN",
+     "N"
+    ],
+    [
+     "L48",
+     "N"
+    ]
+   ],
+   "durations": [
+    "Perennial"
+   ],
+   "habits": [
+    "Forb/herb"
+   ]
+  },
+  "ncsu": {
+   "zones": "3a, 3b, 4a, 4b, 5a, 5b, 6a, 6b, 7a, 7b, 8a, 8b, 9a, 9b",
+   "height": "1 ft. 0 in. - 2 ft. 0 in.",
+   "bloom": "Spring / Summer",
+   "flower_color": "Gold/Yellow / Orange / Red/Burgundy"
+  },
+  "lbj": {
+   "bloom_months": "May, Jun, Jul, Aug, Sep",
+   "size_notes": "1-2 ft (30-60 cm)."
+  }
+ },
+ "canada_goldenrod": {
+  "usda": {
+   "name": "Solidago canadensis L.",
+   "common": "Canada goldenrod",
+   "native": [
+    [
+     "AK",
+     "N"
+    ],
+    [
+     "CAN",
+     "N"
+    ],
+    [
+     "L48",
+     "N"
+    ]
+   ],
+   "durations": [
+    "Perennial"
+   ],
+   "habits": [
+    "Forb/herb"
+   ]
+  },
+  "ncsu": {
+   "zones": "5a, 6a, 6b, 7a, 7b, 8a, 8b, 9a, 9b",
+   "height": "2 ft. 0 in. - 6 ft. 0 in.",
+   "bloom": "Fall / Summer",
+   "flower_color": "Gold/Yellow / Panicle"
+  },
+  "lbj": {
+   "bloom_months": "Sep, Oct, Nov",
+   "size_notes": "Up to about 6 feet tall."
+  }
+ },
+ "new_england_aster": {
+  "usda": {
+   "name": "Symphyotrichum novae-angliae (L.) G.L. Nesom",
+   "common": "New England aster",
+   "native": [
+    [
+     "CAN",
+     "N"
+    ],
+    [
+     "L48",
+     "N"
+    ]
+   ],
+   "durations": [
+    "Perennial"
+   ],
+   "habits": [
+    "Forb/herb"
+   ]
+  },
+  "ncsu": {
+   "zones": "4a, 4b, 5a, 5b, 6a, 6b, 7a, 7b, 8a, 8b",
+   "height": "3 ft. 0 in. - 6 ft. 0 in.",
+   "bloom": "Fall / Summer",
+   "flower_color": "Gold/Yellow / Purple/Lavender / Panicle"
+  },
+  "lbj": {
+   "bloom_months": "Aug, Sep, Oct",
+   "size_notes": "Up to about 6 feet tall."
+  }
+ },
+ "joe_pye_weed": {
+  "usda": {
+   "name": "Eutrochium fistulosum (Barratt) E.E. Lamont",
+   "common": "trumpetweed",
+   "native": [
+    [
+     "CAN",
+     "N"
+    ],
+    [
+     "L48",
+     "N"
+    ]
+   ],
+   "durations": [
+    "Perennial"
+   ],
+   "habits": [
+    "Forb/herb"
+   ]
+  },
+  "ncsu": {
+   "zones": "4a, 4b, 5a, 5b, 6a, 6b, 7a, 7b, 8a, 8b",
+   "height": "4 ft. 0 in. - 8 ft. 0 in.",
+   "bloom": "Fall / Summer",
+   "flower_color": "Pink / Panicle"
+  },
+  "lbj": {
+   "bloom_months": "Jul, Aug, Sep",
+   "size_notes": "Normally 5 to 7 feet high, but can reach 12 feet."
+  }
+ },
+ "ironweed": {
+  "usda": {
+   "name": "Vernonia noveboracensis (L.) Michx.",
+   "common": "New York ironweed",
+   "native": [
+    [
+     "L48",
+     "N"
+    ]
+   ],
+   "durations": [
+    "Perennial"
+   ],
+   "habits": [
+    "Forb/herb"
+   ]
+  },
+  "ncsu": {
+   "zones": "5a, 5b, 6a, 6b, 7a, 7b, 8a, 8b, 9a, 9b",
+   "height": "5 ft. 0 in. - 8 ft. 0 in.",
+   "bloom": "Fall / Summer",
+   "flower_color": "Purple/Lavender / Cyme"
+  },
+  "lbj": {
+   "bloom_months": "Aug, Sep",
+   "size_notes": "Up to about 7 feet tall."
+  }
+ },
+ "wild_bergamot": {
+  "usda": {
+   "name": "Monarda fistulosa L.",
+   "common": "wild bergamot",
+   "native": [
+    [
+     "CAN",
+     "N"
+    ],
+    [
+     "L48",
+     "N"
+    ]
+   ],
+   "durations": [
+    "Perennial"
+   ],
+   "habits": [
+    "Forb/herb",
+    "Subshrub"
+   ]
+  },
+  "ncsu": {
+   "zones": "3a, 3b, 4a, 4b, 5a, 5b, 6a, 6b, 7a, 7b, 8a, 8b, 9a, 9b",
+   "height": "2 ft. 0 in. - 4 ft. 0 in.",
+   "bloom": "Fall / Summer",
+   "flower_color": "Pink / Purple/Lavender / Fragrant"
+  },
+  "lbj": {
+   "bloom_months": "May, Jun, Jul, Aug, Sep",
+   "size_notes": "Up to about 5 feet tall."
+  }
+ },
+ "cardinal_flower": {
+  "usda": {
+   "name": "Lobelia cardinalis L.",
+   "common": "cardinalflower",
+   "native": [
+    [
+     "CAN",
+     "N"
+    ],
+    [
+     "L48",
+     "N"
+    ]
+   ],
+   "durations": [
+    "Perennial"
+   ],
+   "habits": [
+    "Forb/herb"
+   ]
+  },
+  "ncsu": {
+   "zones": "3a, 3b, 4a, 4b, 5a, 5b, 6a, 6b, 7a, 7b, 8a, 8b, 9a, 9b",
+   "height": "4 ft. 0 in. - 5 ft. 0 in.",
+   "bloom": "Fall / Summer",
+   "flower_color": "Pink / Red/Burgundy / White"
+  },
+  "lbj": {
+   "bloom_months": "May, Jun, Jul, Aug, Sep, Oct",
+   "size_notes": "Up to about 6 feet tall."
+  }
+ },
+ "jewelweed": {
+  "usda": {
+   "name": "Impatiens capensis Meerb.",
+   "common": "jewelweed",
+   "native": [
+    [
+     "CAN",
+     "N"
+    ],
+    [
+     "L48",
+     "N"
+    ],
+    [
+     "SPM",
+     "N"
+    ]
+   ],
+   "durations": [
+    "Annual"
+   ],
+   "habits": [
+    "Forb/herb"
+   ]
+  },
+  "ncsu": {
+   "zones": "2a, 2b, 3a, 3b, 4a, 4b, 5a, 5b, 6a, 6b, 7a, 7b, 8a, 8b, 9a, 9b, 10a, 10b, 11a, 11b",
+   "height": "2 ft. 0 in. - 5 ft. 0 in.",
+   "bloom": "Fall / Summer",
+   "flower_color": "Gold/Yellow / Orange / Red/Burgundy"
+  },
+  "lbj": {
+   "bloom_months": "Jul, Aug, Sep, Oct",
+   "size_notes": "Up to about 5 feet tall."
+  }
+ },
+ "pokeweed": {
+  "usda": {
+   "name": "Phytolacca americana L.",
+   "common": "American pokeweed",
+   "native": [
+    [
+     "CAN",
+     "N"
+    ],
+    [
+     "L48",
+     "N"
+    ]
+   ],
+   "durations": [
+    "Perennial"
+   ],
+   "habits": [
+    "Forb/herb"
+   ]
+  },
+  "ncsu": {
+   "zones": "4a, 4b, 5a, 5b, 6a, 6b, 7a, 7b, 8a, 8b",
+   "height": "4 ft. 0 in. - 10 ft. 0 in.",
+   "bloom": "Fall / Summer",
+   "flower_color": "Green / White / Raceme"
+  },
+  "lbj": {
+   "bloom_months": "Jan, Feb, Mar, Apr, May, Jun, Jul, Aug, Sep, Oct, Nov, Dec",
+   "size_notes": "Up to about 20 feet tall, often much shorter."
+  }
+ },
+ "common_ragweed": {
+  "usda": {
+   "name": "Ambrosia artemisiifolia L.",
+   "common": "annual ragweed",
+   "native": [
+    [
+     "CAN",
+     "N"
+    ],
+    [
+     "HI",
+     "I"
+    ],
+    [
+     "L48",
+     "I"
+    ],
+    [
+     "L48",
+     "N"
+    ]
+   ],
+   "durations": [
+    "Annual"
+   ],
+   "habits": [
+    "Forb/herb"
+   ]
+  },
+  "ncsu": {
+   "zones": "",
+   "height": "1 ft. 0 in. - 6 ft. 0 in.",
+   "bloom": "Fall / Summer",
+   "flower_color": "Brown/Copper / Gold/Yellow / Green"
+  },
+  "lbj": {
+   "bloom_months": "Jun, Jul, Aug",
+   "size_notes": "Up to about 5 feet tall, often much shorter."
+  }
+ },
+ "bull_thistle": {
+  "usda": {
+   "name": "Cirsium vulgare (Savi) Ten.",
+   "common": "bull thistle",
+   "native": [
+    [
+     "AK",
+     "I"
+    ],
+    [
+     "CAN",
+     "I"
+    ],
+    [
+     "HI",
+     "I"
+    ],
+    [
+     "L48",
+     "I"
+    ],
+    [
+     "SPM",
+     "I"
+    ]
+   ],
+   "durations": [
+    "Biennial"
+   ],
+   "habits": [
+    "Forb/herb"
+   ]
+  },
+  "ncsu": {
+   "zones": "3a, 3b, 4a, 4b, 5a, 5b, 6a, 6b, 7a, 7b, 8a, 8b",
+   "height": "",
+   "bloom": "Summer",
+   "flower_color": "Pink / Purple/Lavender / Head"
+  },
+  "lbj": null
+ },
+ "virginia_bluebells": {
+  "usda": {
+   "name": "Mertensia virginica (L.) Pers. ex Link",
+   "common": "Virginia bluebells",
+   "native": [
+    [
+     "CAN",
+     "N"
+    ],
+    [
+     "L48",
+     "N"
+    ]
+   ],
+   "durations": [
+    "Perennial"
+   ],
+   "habits": [
+    "Forb/herb"
+   ]
+  },
+  "ncsu": {
+   "zones": "3a, 3b, 4a, 4b, 5a, 5b, 6a, 6b, 7a, 7b, 8a, 8b, 9a, 9b",
+   "height": "1 ft. 6 in. - 2 ft. 0 in.",
+   "bloom": "Spring",
+   "flower_color": "Blue / Pink / Cyme"
+  },
+  "lbj": {
+   "bloom_months": "Mar, Apr, May, Jun",
+   "size_notes": "Up to about 2 feet tall."
+  }
+ },
+ "large_flowered_trillium": {
+  "usda": {
+   "name": "Trillium grandiflorum (Michx.) Salisb.",
+   "common": "white trillium",
+   "native": [
+    [
+     "CAN",
+     "N"
+    ],
+    [
+     "L48",
+     "N"
+    ]
+   ],
+   "durations": [
+    "Perennial"
+   ],
+   "habits": [
+    "Forb/herb"
+   ]
+  },
+  "ncsu": {
+   "zones": "4a, 4b, 5a, 5b, 6a, 6b, 7a, 7b, 8a, 8b",
+   "height": "1 ft. 0 in. - 3 ft. 0 in.",
+   "bloom": "Spring",
+   "flower_color": "Pink / White / Solitary"
+  },
+  "lbj": {
+   "bloom_months": "May, Jun",
+   "size_notes": "Up to about 15 inches tall."
+  }
+ },
+ "mayapple": {
+  "usda": {
+   "name": "Podophyllum peltatum L.",
+   "common": "mayapple",
+   "native": [
+    [
+     "CAN",
+     "N"
+    ],
+    [
+     "L48",
+     "N"
+    ]
+   ],
+   "durations": [
+    "Perennial"
+   ],
+   "habits": [
+    "Forb/herb"
+   ]
+  },
+  "ncsu": {
+   "zones": "3a, 3b, 4a, 4b, 5a, 5b, 6a, 6b, 7a, 7b, 8a, 8b",
+   "height": "1 ft. 0 in. - 1 ft. 6 in.",
+   "bloom": "Spring",
+   "flower_color": "White / Solitary"
+  },
+  "lbj": {
+   "bloom_months": "Mar, Apr, May",
+   "size_notes": "Height: 12-18 inches"
+  }
+ },
+ "bloodroot": {
+  "usda": {
+   "name": "Sanguinaria canadensis L.",
+   "common": "bloodroot",
+   "native": [
+    [
+     "CAN",
+     "N"
+    ],
+    [
+     "L48",
+     "N"
+    ]
+   ],
+   "durations": [
+    "Perennial"
+   ],
+   "habits": [
+    "Forb/herb"
+   ]
+  },
+  "ncsu": {
+   "zones": "",
+   "height": "",
+   "bloom": "Spring",
+   "flower_color": "White / Spring"
+  },
+  "lbj": {
+   "bloom_months": "Mar, Apr",
+   "size_notes": "Up to about 2 feet tall."
+  }
+ },
+ "common_blue_violet": {
+  "usda": {
+   "name": "Viola sororia Willd.",
+   "common": "common blue violet",
+   "native": [
+    [
+     "CAN",
+     "N"
+    ],
+    [
+     "L48",
+     "N"
+    ]
+   ],
+   "durations": [
+    "Annual",
+    "Perennial"
+   ],
+   "habits": [
+    "Forb/herb"
+   ]
+  },
+  "ncsu": {
+   "zones": "3a, 3b, 4a, 4b, 5a, 5b, 6a, 6b, 7a, 7b",
+   "height": "0 ft. 6 in. - 0 ft. 10 in.",
+   "bloom": "Spring / Summer",
+   "flower_color": "Blue / Pink / Purple/Lavender / White"
+  },
+  "lbj": {
+   "bloom_months": "Mar, Apr, May",
+   "size_notes": "Up to about 10 inches tall."
+  }
+ },
+ "christmas_fern": {
+  "usda": {
+   "name": "Polystichum acrostichoides (Michx.) Schott",
+   "common": "Christmas fern",
+   "native": [
+    [
+     "CAN",
+     "N"
+    ],
+    [
+     "L48",
+     "N"
+    ]
+   ],
+   "durations": [
+    "Perennial"
+   ],
+   "habits": [
+    "Forb/herb"
+   ]
+  },
+  "ncsu": {
+   "zones": "3a, 3b, 4a, 4b, 5a, 5b, 6a, 6b, 7a, 7b, 8a, 8b, 9a, 9b",
+   "height": "1 ft. 0 in. - 3 ft. 0 in.",
+   "bloom": "",
+   "flower_color": ""
+  },
+  "lbj": {
+   "bloom_months": "",
+   "size_notes": "Normally 1.5 to 2 feet, occasionally 3 feet tall."
+  }
+ },
+ "cinnamon_fern": {
+  "usda": {
+   "name": "Osmunda cinnamomea L.",
+   "common": "cinnamon fern",
+   "native": [
+    [
+     "CAN",
+     "N"
+    ],
+    [
+     "L48",
+     "N"
+    ],
+    [
+     "PR",
+     "N"
+    ],
+    [
+     "SPM",
+     "N"
+    ]
+   ],
+   "durations": [
+    "Perennial"
+   ],
+   "habits": [
+    "Forb/herb"
+   ]
+  },
+  "ncsu": {
+   "zones": "4a, 4b, 5a, 5b, 6a, 6b, 7a, 7b, 8a, 8b, 9a, 9b",
+   "height": "2 ft. 0 in. - 6 ft. 0 in.",
+   "bloom": "",
+   "flower_color": ""
+  },
+  "lbj": null
+ },
+ "hay_scented_fern": {
+  "usda": {
+   "name": "Dennstaedtia punctilobula (Michx.) T. Moore",
+   "common": "eastern hayscented fern",
+   "native": [
+    [
+     "CAN",
+     "N"
+    ],
+    [
+     "L48",
+     "N"
+    ]
+   ],
+   "durations": [
+    "Perennial"
+   ],
+   "habits": [
+    "Forb/herb"
+   ]
+  },
+  "ncsu": {
+   "zones": "3a, 3b, 4a, 4b, 5a, 5b, 6a, 6b, 7a, 7b, 8a, 8b",
+   "height": "1 ft. 0 in. - 2 ft. 0 in.",
+   "bloom": "",
+   "flower_color": ""
+  },
+  "lbj": {
+   "bloom_months": "",
+   "size_notes": "Up to about 4 feet tall."
+  }
+ },
+ "dandelion": {
+  "usda": {
+   "name": "Taraxacum officinale F.H. Wigg.",
+   "common": "common dandelion",
+   "native": [
+    [
+     "AK",
+     "I"
+    ],
+    [
+     "AK",
+     "N"
+    ],
+    [
+     "CAN",
+     "I"
+    ],
+    [
+     "CAN",
+     "N"
+    ],
+    [
+     "GL",
+     "I"
+    ],
+    [
+     "GL",
+     "N"
+    ],
+    [
+     "HI",
+     "I"
+    ],
+    [
+     "L48",
+     "I"
+    ],
+    [
+     "L48",
+     "N"
+    ],
+    [
+     "PR",
+     "I"
+    ],
+    [
+     "SPM",
+     "I"
+    ]
+   ],
+   "durations": [
+    "Perennial"
+   ],
+   "habits": [
+    "Forb/herb"
+   ]
+  },
+  "ncsu": {
+   "zones": "",
+   "height": "0 ft. 2 in. - 0 ft. 6 in.",
+   "bloom": "Spring",
+   "flower_color": "Gold/Yellow / Head"
+  },
+  "lbj": null
+ },
+ "white_clover": {
+  "usda": {
+   "name": "Trifolium repens L.",
+   "common": "white clover",
+   "native": [
+    [
+     "AK",
+     "I"
+    ],
+    [
+     "CAN",
+     "I"
+    ],
+    [
+     "GL",
+     "I"
+    ],
+    [
+     "HI",
+     "I"
+    ],
+    [
+     "L48",
+     "I"
+    ],
+    [
+     "SPM",
+     "I"
+    ]
+   ],
+   "durations": [
+    "Perennial"
+   ],
+   "habits": [
+    "Forb/herb"
+   ]
+  },
+  "ncsu": {
+   "zones": "3a, 3b, 4a, 4b, 5a, 5b, 6a, 6b, 7a, 7b, 8a, 8b, 9a, 9b, 10a, 10b",
+   "height": "0 ft. 4 in. - 0 ft. 6 in.",
+   "bloom": "Spring / Summer",
+   "flower_color": "White / Head"
+  },
+  "lbj": null
+ },
+ "broadleaf_plantain": {
+  "usda": {
+   "name": "Plantago major L.",
+   "common": "common plantain",
+   "native": [
+    [
+     "AK",
+     "I"
+    ],
+    [
+     "CAN",
+     "I"
+    ],
+    [
+     "GL",
+     "I"
+    ],
+    [
+     "HI",
+     "I"
+    ],
+    [
+     "L48",
+     "I"
+    ],
+    [
+     "PB",
+     "I"
+    ],
+    [
+     "PR",
+     "I"
+    ],
+    [
+     "SPM",
+     "I"
+    ],
+    [
+     "VI",
+     "I"
+    ]
+   ],
+   "durations": [
+    "Perennial"
+   ],
+   "habits": [
+    "Forb/herb"
+   ]
+  },
+  "ncsu": {
+   "zones": "3a, 3b, 4a, 4b, 5a, 5b, 6a, 6b, 7a, 7b, 8a, 8b, 9a, 9b, 10a, 10b, 11a, 11b, 12a, 12b",
+   "height": "",
+   "bloom": "Spring / Summer",
+   "flower_color": "Green / White / Spike"
+  },
+  "lbj": null
+ },
+ "wild_onion": {
+  "usda": {
+   "name": "Allium canadense L.",
+   "common": "meadow garlic",
+   "native": [
+    [
+     "CAN",
+     "N"
+    ],
+    [
+     "L48",
+     "N"
+    ]
+   ],
+   "durations": [
+    "Perennial"
+   ],
+   "habits": [
+    "Forb/herb"
+   ]
+  },
+  "ncsu": {
+   "zones": "4a, 4b, 5a, 5b, 6a, 6b, 7a, 7b, 8a, 8b",
+   "height": "0 ft. 8 in. - 1 ft. 6 in.",
+   "bloom": "Spring / Summer",
+   "flower_color": "Pink / Purple/Lavender / White"
+  },
+  "lbj": {
+   "bloom_months": "May, Jun, Jul",
+   "size_notes": "Flower stalk up to about 12 inches tall."
+  }
+ },
+ "broadleaf_cattail": {
+  "usda": {
+   "name": "Typha latifolia L.",
+   "common": "broadleaf cattail",
+   "native": [
+    [
+     "AK",
+     "N"
+    ],
+    [
+     "CAN",
+     "N"
+    ],
+    [
+     "HI",
+     "I"
+    ],
+    [
+     "L48",
+     "N"
+    ]
+   ],
+   "durations": [
+    "Perennial"
+   ],
+   "habits": [
+    "Forb/herb"
+   ]
+  },
+  "ncsu": {
+   "zones": "3a, 3b, 4a, 4b, 5a, 5b, 6a, 6b, 7a, 7b, 8a, 8b, 9a, 9b, 10a, 10b",
+   "height": "5 ft. 0 in. - 10 ft. 0 in.",
+   "bloom": "Spring / Summer",
+   "flower_color": "Brown/Copper / Gold/Yellow / Good Cut"
+  },
+  "lbj": {
+   "bloom_months": "Apr, May, Jun",
+   "size_notes": "Growing in dense, grassy mats, cattails reach a usual height of 7 feet, but may be up to about 10 feet. Stems are tall, erect and unbranched."
+  }
+ },
+ "soft_rush": {
+  "usda": {
+   "name": "Juncus effusus L.",
+   "common": "common rush",
+   "native": [
+    [
+     "AK",
+     "N"
+    ],
+    [
+     "CAN",
+     "N"
+    ],
+    [
+     "HI",
+     "I"
+    ],
+    [
+     "L48",
+     "N"
+    ],
+    [
+     "SPM",
+     "N"
+    ]
+   ],
+   "durations": [
+    "Perennial"
+   ],
+   "habits": [
+    "Graminoid"
+   ]
+  },
+  "ncsu": {
+   "zones": "4a, 4b, 5a, 5b, 6a, 6b, 7a, 7b, 8a, 8b, 9a, 9b",
+   "height": "1 ft. 0 in. - 3 ft. 0 in.",
+   "bloom": "Summer",
+   "flower_color": "Brown/Copper / Gold/Yellow / Cyme"
+  },
+  "lbj": {
+   "bloom_months": "Jul, Aug, Sep",
+   "size_notes": "Up to about 4 feet tall."
+  }
+ },
+ "little_bluestem": {
+  "usda": {
+   "name": "Schizachyrium scoparium (Michx.) Nash",
+   "common": "little bluestem",
+   "native": [
+    [
+     "CAN",
+     "N"
+    ],
+    [
+     "HI",
+     "I"
+    ],
+    [
+     "L48",
+     "N"
+    ]
+   ],
+   "durations": [
+    "Perennial"
+   ],
+   "habits": [
+    "Graminoid"
+   ]
+  },
+  "ncsu": {
+   "zones": "3a, 3b, 4a, 4b, 5a, 5b, 6a, 6b, 7a, 7b, 8a, 8b, 9a, 9b",
+   "height": "2 ft. 0 in. - 4 ft. 0 in.",
+   "bloom": "Fall / Summer",
+   "flower_color": "Purple/Lavender / Raceme"
+  },
+  "lbj": {
+   "bloom_months": "Jun, Jul, Aug, Sep, Oct, Nov, Dec",
+   "size_notes": "Up to about 7 feet tall, often shorter."
+  }
+ },
+ "switchgrass": {
+  "usda": {
+   "name": "Panicum virgatum L.",
+   "common": "switchgrass",
+   "native": [
+    [
+     "CAN",
+     "N"
+    ],
+    [
+     "HI",
+     "I"
+    ],
+    [
+     "L48",
+     "N"
+    ]
+   ],
+   "durations": [
+    "Perennial"
+   ],
+   "habits": [
+    "Graminoid"
+   ]
+  },
+  "ncsu": {
+   "zones": "5a, 5b, 6a, 6b, 7a, 7b, 8a, 8b, 9a, 9b",
+   "height": "3 ft. 0 in. - 7 ft. 0 in.",
+   "bloom": "Fall / Summer / Winter",
+   "flower_color": "Gold/Yellow / Pink / Purple/Lavender / Red/Burgundy"
+  },
+  "lbj": {
+   "bloom_months": "Aug, Sep, Oct, Nov",
+   "size_notes": "Up to about 10 feet tall, often shorter."
+  }
+ },
+ "broomsedge": {
+  "usda": {
+   "name": "Andropogon virginicus L.",
+   "common": "broomsedge bluestem",
+   "native": [
+    [
+     "CAN",
+     "N"
+    ],
+    [
+     "HI",
+     "I"
+    ],
+    [
+     "L48",
+     "N"
+    ],
+    [
+     "PB",
+     "I"
+    ],
+    [
+     "PR",
+     "N"
+    ]
+   ],
+   "durations": [
+    "Perennial"
+   ],
+   "habits": [
+    "Graminoid"
+   ]
+  },
+  "ncsu": {
+   "zones": "3a, 3b, 4a, 4b, 5a, 5b, 6a, 6b, 7a, 7b, 8a, 8b, 9a, 9b",
+   "height": "2 ft. 0 in. - 4 ft. 0 in.",
+   "bloom": "Fall",
+   "flower_color": "Orange / Fall"
+  },
+  "lbj": {
+   "bloom_months": "Sep, Oct, Nov",
+   "size_notes": "Up to about 6 feet tall, sometimes taller."
+  }
+ },
+ "virginia_creeper": {
+  "usda": {
+   "name": "Parthenocissus quinquefolia (L.) Planch.",
+   "common": "Virginia creeper",
+   "native": [
+    [
+     "CAN",
+     "N"
+    ],
+    [
+     "L48",
+     "N"
+    ]
+   ],
+   "durations": [
+    "Perennial"
+   ],
+   "habits": [
+    "Vine"
+   ]
+  },
+  "ncsu": {
+   "zones": "3a, 3b, 4a, 4b, 5a, 5b, 6a, 6b, 7a, 7b, 8a, 8b, 9a, 9b, 10a, 10b",
+   "height": "30 ft. 0 in. - 50 ft. 0 in.",
+   "bloom": "Spring / Summer",
+   "flower_color": "Green / White / Insignificant"
+  },
+  "lbj": {
+   "bloom_months": "May, Jun",
+   "size_notes": "Stems climbing or scrambling, up to about 40 feet long."
+  }
+ },
+ "poison_ivy": {
+  "usda": {
+   "name": "Toxicodendron radicans (L.) Kuntze",
+   "common": "eastern poison ivy",
+   "native": [
+    [
+     "CAN",
+     "N"
+    ],
+    [
+     "L48",
+     "N"
+    ]
+   ],
+   "durations": [
+    "Perennial"
+   ],
+   "habits": [
+    "Forb/herb",
+    "Shrub",
+    "Subshrub",
+    "Vine"
+   ]
+  },
+  "ncsu": {
+   "zones": "4a, 4b, 5a, 5b, 6a, 6b, 7a, 7b, 8a, 8b, 9a, 9b, 10a, 10b",
+   "height": "1 ft. 0 in. - 150 ft. 0 in.",
+   "bloom": "Spring",
+   "flower_color": "Green / White / Panicle"
+  },
+  "lbj": {
+   "bloom_months": "Apr, May, Jun",
+   "size_notes": "Up to about 18 inches tall on forest floor. Up to about 5 feet tall when shrub-like. Up to about 100 feet long as a vine."
+  }
+ },
+ "trumpet_creeper": {
+  "usda": {
+   "name": "Campsis radicans (L.) Seem. ex Bureau",
+   "common": "trumpet creeper",
+   "native": [
+    [
+     "CAN",
+     "N"
+    ],
+    [
+     "L48",
+     "N"
+    ]
+   ],
+   "durations": [
+    "Perennial"
+   ],
+   "habits": [
+    "Vine"
+   ]
+  },
+  "ncsu": {
+   "zones": "4a, 4b, 5a, 5b, 6a, 6b, 7a, 7b, 8a, 8b, 9a, 9b, 10a, 10b",
+   "height": "30 ft. 0 in. - 40 ft. 0 in.",
+   "bloom": "Summer",
+   "flower_color": "Gold/Yellow / Orange / Red/Burgundy"
+  },
+  "lbj": {
+   "bloom_months": "Jun, Jul, Aug, Sep",
+   "size_notes": "Stems up to about 35 feet long."
+  }
+ },
+ "japanese_honeysuckle": {
+  "usda": {
+   "name": "Lonicera japonica Thunb.",
+   "common": "Japanese honeysuckle",
+   "native": [
+    [
+     "CAN",
+     "I"
+    ],
+    [
+     "HI",
+     "I"
+    ],
+    [
+     "L48",
+     "I"
+    ],
+    [
+     "PR",
+     "I"
+    ]
+   ],
+   "durations": [
+    "Perennial"
+   ],
+   "habits": [
+    "Vine"
+   ]
+  },
+  "ncsu": {
+   "zones": "5a, 5b, 6a, 6b, 7a, 7b, 8a, 8b",
+   "height": "16 ft. 0 in. - 29 ft. 6 in.",
+   "bloom": "Fall / Spring / Summer",
+   "flower_color": "Gold/Yellow / White / Raceme"
+  },
+  "lbj": null
+ },
+ "blanket_flower": {
+  "usda": {
+   "name": "Gaillardia pulchella Foug.",
+   "common": "Indian blanket",
+   "native": [
+    [
+     "AK",
+     "I"
+    ],
+    [
+     "CAN",
+     "I"
+    ],
+    [
+     "HI",
+     "I"
+    ],
+    [
+     "L48",
+     "N"
+    ],
+    [
+     "PB",
+     "I"
+    ]
+   ],
+   "durations": [
+    "Annual",
+    "Biennial",
+    "Perennial"
+   ],
+   "habits": [
+    "Forb/herb",
+    "Subshrub"
+   ]
+  },
+  "ncsu": {
+   "zones": "5a, 5b, 6a, 6b, 7a, 7b, 8a, 8b, 9a, 9b",
+   "height": "1 ft. 0 in. - 2 ft. 0 in.",
+   "bloom": "Fall / Spring / Summer",
+   "flower_color": "Brown/Copper / Gold/Yellow / Orange / Purple/Lavender"
+  },
+  "lbj": {
+   "bloom_months": "May, Jun, Jul, Aug",
+   "size_notes": "Up to about 2 feet tall, often shorter."
+  }
+ },
+ "lanceleaf_coreopsis": {
+  "usda": {
+   "name": "Coreopsis lanceolata L.",
+   "common": "lanceleaf tickseed",
+   "native": [
+    [
+     "CAN",
+     "N"
+    ],
+    [
+     "HI",
+     "I"
+    ],
+    [
+     "L48",
+     "N"
+    ],
+    [
+     "PB",
+     "I"
+    ]
+   ],
+   "durations": [
+    "Perennial"
+   ],
+   "habits": [
+    "Forb/herb"
+   ]
+  },
+  "ncsu": {
+   "zones": "4a, 4b, 5a, 5b, 6a, 6b, 7a, 7b, 8a, 8b, 9a, 9b",
+   "height": "1 ft. 0 in. - 3 ft. 0 in.",
+   "bloom": "Spring / Summer",
+   "flower_color": "Gold/Yellow / Orange / Head"
+  },
+  "lbj": {
+   "bloom_months": "Apr, May, Jun",
+   "size_notes": "Up to about 2 feet tall."
+  }
+ },
+ "sea_oats": {
+  "usda": {
+   "name": "Uniola paniculata L.",
+   "common": "seaoats",
+   "native": [
+    [
+     "L48",
+     "N"
+    ]
+   ],
+   "durations": [
+    "Perennial"
+   ],
+   "habits": [
+    "Graminoid"
+   ]
+  },
+  "ncsu": {
+   "zones": "7a, 7b, 8a, 8b, 9a, 9b, 10a, 10b, 11a, 11b",
+   "height": "4 ft. 0 in. - 6 ft. 0 in.",
+   "bloom": "Summer",
+   "flower_color": "White / Panicle"
+  },
+  "lbj": {
+   "bloom_months": "Jun, Jul",
+   "size_notes": "Up to about 8 feet tall."
+  }
+ },
+ "muhly_grass": {
+  "usda": {
+   "name": "Muhlenbergia capillaris (Lam.) Trin.",
+   "common": "hairawn muhly",
+   "native": [
+    [
+     "L48",
+     "N"
+    ],
+    [
+     "PR",
+     "N"
+    ]
+   ],
+   "durations": [
+    "Perennial"
+   ],
+   "habits": [
+    "Graminoid"
+   ]
+  },
+  "ncsu": {
+   "zones": "5a, 5b, 6a, 6b, 7a, 7b, 8a, 8b, 9a, 9b",
+   "height": "2 ft. 0 in. - 3 ft. 0 in.",
+   "bloom": "Fall",
+   "flower_color": "Cream/Tan / Pink / Purple/Lavender / Red/Burgundy"
+  },
+  "lbj": {
+   "bloom_months": "Oct",
+   "size_notes": "Up to about 5 feet tall, often shorter."
+  }
+ }
+}
