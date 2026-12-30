@@ -63,16 +63,24 @@ for (const s of species) {
   const art = document.createElement('article');
   art.dataset.status = statusOf(s);
   art.dataset.search = (s.common + ' ' + s.latin).toLowerCase();
+  const demo = (view) => `../index.html#view=${view}&species=${s.key}`;
   art.innerHTML = `
     <div class="imgs">
       <a href="packet/${s.key}.jpg" title="Open full-size seed-packet photo"><img src="packet/${s.key}.jpg" alt="${s.common} seed packet, in habitat" loading="lazy"><span>Packet · JPG ↗</span></a>
       <a href="catalog/${s.key}.png" title="Open full-size catalog cutout"><img src="catalog/${s.key}.png" alt="${s.common} isolated catalog cutout" loading="lazy"><span>Catalog · PNG ↗</span></a>
     </div>
     <div class="body">
-      <h2>${s.common}</h2>
-      <div class="latin">${s.latin}</div>
+      <a class="name-link" href="${demo('species')}" title="Open ${s.common} in the live 3D demo: one plant">
+        <h2>${s.common}</h2>
+        <div class="latin">${s.latin}</div>
+      </a>
       <div class="badges">
         <span class="badge ${statusOf(s)}">${badgeLabel(s)}</span>
+      </div>
+      <div class="demo-links">
+        <a href="${demo('species')}" title="One plant of ${s.common}, up close">One plant</a>
+        <a href="${demo('seasons')}" title="${s.common} through the whole year">Through the year</a>
+        <a href="${demo('field')}" title="A field full of just ${s.common}">Field of them</a>
       </div>
     </div>`;
   main.appendChild(art);

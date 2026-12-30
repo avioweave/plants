@@ -66,7 +66,7 @@ for (const sp of P.SPECIES) {
   btn.dataset.search = (sp.common + ' ' + sp.latin).toLowerCase();
   btn.title = `${sp.common} (${sp.latin})`;
   const img = document.createElement('img');
-  img.src = `species-icons/${sp.key}.png`; img.alt = ''; img.loading = 'lazy'; img.width = 52; img.height = 52;
+  img.src = `species-icons/${sp.key}.png`; img.alt = ''; img.loading = 'lazy'; img.width = 48; img.height = 64;
   const span = document.createElement('span');
   span.textContent = sp.common;
   if (sp.invasive) { const inv = document.createElement('span'); inv.className = 'inv'; inv.textContent = ' (invasive)'; span.appendChild(inv); }
@@ -112,6 +112,7 @@ const sync = () => {
     gallery: 'Every species, grouped by its main habitat. Drag to orbit, scroll to zoom. Slide the date through the year.',
     seasons: 'One species on eight dates through the year (zone sets the calendar).',
     species: 'One plant up close. Drag to orbit.',
+    field: 'A field of just this one species, at full density. Drag to orbit, scroll to zoom.',
     scene: state.cam === 'walk' ? 'Walk: W A S D or arrows to move, drag to look, Shift to run.' : 'Fly: drag to orbit, right-drag to pan, scroll to zoom.',
   };
   $('help').textContent = help[state.view];
@@ -304,6 +305,22 @@ function buildScene(keepCamera) {
   setCamera(!keepCamera);
 }
 
+// field: just this one species, at full density, over the same SCENE_R-based area the scene views use
+function buildField(keepCamera) {
+  clearContent();
+  field = new P.PlantField({ renderer, dayOfYear: state.day, zone: state.zone, wind: windState(), lights: [hemi, sun] });
+  for (const [t, on] of Object.entries(state.tiers)) field.setTier(t, { enabled: on });
+  const area = { x0: -SCENE_R, z0: -SCENE_R, x1: SCENE_R, z1: SCENE_R };
+  const t0 = performance.now();
+  field.addPatch('main', P.scatterPlants({ species: [state.species], area, density: 3, date: state.day, zone: state.zone, seed: 11, includeDormant: true, max: 400000 }));
+  content.add(groundPlane(4000, srgb(turfColor(state.day))));
+  scene.add(field.group);
+  scene.fog = new THREE.Fog(SKY, 250, 1400);
+  field.scatterMs = Math.round(performance.now() - t0);
+  if (!keepCamera) { camera.position.set(0, 55, 90); controls.target.set(0, 0, 0); }
+  controls.enabled = true; controls.maxDistance = 900; controls.minDistance = 2;
+}
+
 function addStandInTrees(x0, z0, x1, z1, dens = 0.01) {
   // stand-in trees (simple cones and trunks) so the woodland reads as woodland; use AvioWeave Trees for real ones
   const r = P.mulberry32(99);
@@ -364,17 +381,24 @@ function set(s = {}, keepCamera) {
   const sameView = prev.view === state.view && ((state.view !== 'scene' && state.view !== 'gallery') || prev.habitat === state.habitat);
   if (key(state) !== built) {
     built = key(state);
-    if (state.view === 'scene' && field && sameView && prev.habitat === state.habitat && prev.zone === state.zone) {
+    if ((state.view === 'scene' || state.view === 'field') && field && sameView && prev.zone === state.zone
+        && (state.view !== 'scene' || prev.habitat === state.habitat) && (state.view !== 'field' || prev.species === state.species)) {
       // date only: keep the instances (plants that show nothing that day are simply not drawn)
       field.setDate(state.day, { zone: state.zone });
-      const avg = P.getAverageColor(state.habitat === 'woodland_edge' ? 'meadow' : state.habitat, state.day, state.zone, { density: 0.55 });
-      const g = content.children.find((c) => c.name === 'ground');
-      if (g && state.habitat !== 'woodland') g.material.color = srgb(state.habitat === 'dune' ? P.getAverageColor('dune', state.day, state.zone, { ground: [0.82, 0.76, 0.62], density: 0.55 }).color : turfColor(state.day));
+      if (state.view === 'scene') {
+        const avg = P.getAverageColor(state.habitat === 'woodland_edge' ? 'meadow' : state.habitat, state.day, state.zone, { density: 0.55 });
+        const g = content.children.find((c) => c.name === 'ground');
+        if (g && state.habitat !== 'woodland') g.material.color = srgb(state.habitat === 'dune' ? P.getAverageColor('dune', state.day, state.zone, { ground: [0.82, 0.76, 0.62], density: 0.55 }).color : turfColor(state.day));
+      } else {
+        const g = content.children.find((c) => c.name === 'ground');
+        if (g) g.material.color = srgb(turfColor(state.day));
+      }
     } else {
       const keep = keepCamera ?? sameView;
       if (state.view === 'gallery') buildGallery(keep);
       else if (state.view === 'seasons') buildSeasons(keep && prev.species === state.species);
       else if (state.view === 'species') buildSpecies(keep && prev.species === state.species);
+      else if (state.view === 'field') buildField(keep && prev.species === state.species);
       else buildScene(keep);
     }
   }

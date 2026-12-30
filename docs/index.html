@@ -34,9 +34,10 @@
       <option value="gallery">Species by habitat</option>
       <option value="seasons">One species through the year</option>
       <option value="species">One plant</option>
+      <option value="field">Field of one species</option>
       <option value="scene">Scene (walk / fly)</option>
     </select></label>
-    <label data-for="seasons species" class="species-field">Species
+    <label data-for="seasons species field" class="species-field">Species
       <button type="button" id="speciesBtn" class="species-btn" aria-haspopup="true" aria-expanded="false"></button>
       <select id="species" class="visually-hidden" aria-hidden="true" tabindex="-1"></select>
     </label>
@@ -50,13 +51,13 @@
       <option value="woodland">Woodland floor</option>
     </select></label>
     <label data-for="scene">Camera <select id="cam"><option value="walk">walk</option><option value="fly">fly</option></select></label>
-    <label data-for="gallery species scene">Date <input type="range" id="day" min="1" max="365" step="1" value="190"> <span id="dayOut"></span></label>
+    <label data-for="gallery species scene field">Date <input type="range" id="day" min="1" max="365" step="1" value="190"> <span id="dayOut"></span></label>
     <label>Zone <select id="zone"></select></label>
     <label>Wind <input type="range" id="wind" min="0" max="10" step="1" value="3"> <span id="windOut"></span></label>
-    <label data-for="scene" class="chk"><input type="checkbox" id="tWalk" checked> walk</label>
-    <label data-for="scene" class="chk"><input type="checkbox" id="tNear" checked> near</label>
-    <label data-for="scene" class="chk"><input type="checkbox" id="tMid" checked> mid</label>
-    <label data-for="scene" class="chk"><input type="checkbox" id="tSeeds" checked> seeds</label>
+    <label data-for="scene field" class="chk"><input type="checkbox" id="tWalk" checked> walk</label>
+    <label data-for="scene field" class="chk"><input type="checkbox" id="tNear" checked> near</label>
+    <label data-for="scene field" class="chk"><input type="checkbox" id="tMid" checked> mid</label>
+    <label data-for="scene field" class="chk"><input type="checkbox" id="tSeeds" checked> seeds</label>
   </form>
   <div id="speciesPicker" class="species-picker" hidden>
     <input type="search" id="speciesSearch" placeholder="Find a species (common or latin name)" aria-label="Find a species">

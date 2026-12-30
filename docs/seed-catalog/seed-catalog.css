@@ -20,6 +20,8 @@ article .imgs a { flex: 1; min-width: 0; text-decoration: none; color: #22634d; 
 article .imgs img { display: block; width: 100%; aspect-ratio: 3 / 4; object-fit: contain; background: #f0efe6; }
 article .imgs span { display: block; padding: 4px 0 2px; }
 article .body { padding: 10px 14px 14px; }
+article .body a.name-link { display: block; text-decoration: none; color: inherit; }
+article .body a.name-link:hover h2 { text-decoration: underline; }
 article h2 { font: 600 19px Georgia, serif; margin: 0 0 2px; }
 article .latin { font-style: italic; color: #567065; font-size: 13px; }
 .badges { margin-top: 8px; display: flex; gap: 6px; flex-wrap: wrap; }
@@ -27,5 +29,9 @@ article .latin { font-style: italic; color: #567065; font-size: 13px; }
 .badge.native { background: #e1f0e6; color: #1f6b43; }
 .badge.introduced { background: #eef1e3; color: #6b6b1f; }
 .badge.invasive { background: #fbe3e1; color: #a3291d; }
+.demo-links { margin-top: 10px; display: flex; gap: 6px; flex-wrap: wrap; }
+.demo-links a { font-size: 12px; text-decoration: none; color: #22634d; background: #eef1e3; border: 1px solid #d8e2d0;
+  border-radius: 999px; padding: 4px 10px; }
+.demo-links a:hover { background: #dbe8f5; border-color: #5c7a99; }
 footer { padding: 4% 4% 6%; color: #456056; font-size: 13px; max-width: 80ch; }
 @media (max-width: 640px) { .bar output { margin-left: 0; width: 100%; } }
