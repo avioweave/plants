@@ -151,6 +151,12 @@ trillium, umbrella (mayapple) and vines (sprawling on the ground, or climbing a 
 * **[avioweave/surfaces](https://github.com/avioweave/surfaces):** ground materials and mass turf / grass blades. A
   meadow material can take `bloomPatches()` or `getAverageColor()` from this library, or scatter plants with
   `scatterPlants()` over its own ground.
+* **[avioweave/growth](https://github.com/avioweave/growth):** the seasonal calendar engine itself
+  (`plantState`/`phaseName`/`climateShift`/`zoneValue`/etc.) moved there, extracted byte-for-byte, so Trees,
+  Garden and anything else with a growing season share one engine. `src/phenology.js` and `src/climate.js` here
+  are now thin re-exports from `@avioweave/growth` -- every existing import of `@avioweave/plants` (this
+  package's own public API) is completely unchanged; new consumers that aren't already depending on plants
+  should import the engine from `@avioweave/growth` directly instead.
 
 ## Tests
 
