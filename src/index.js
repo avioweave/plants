@@ -14,6 +14,7 @@ export { plantState, phaseName, dayOfYear, parseDate, resolveDay, resolveSnow, h
 export { BEAUFORT, GROUND_WIND, beaufortWind, beaufortForce, normalizeWind, downwind, windLean, windSway, windUniforms, DEFAULT_WIND, WIND_GLSL } from './wind.js';
 export { generatePlant, plantSize, OUTLINES } from './generator.js';
 export { scatterPlants, bloomPatches, VARIANTS } from './scatter.js';
+export { siteField, siteAffinity } from './site.js';
 export { getAverageColor, plantColor, communityWeights, FLOWER_SHARE, COVER } from './color.js';
 
 // three.js

@@ -1308,6 +1308,11 @@ export const SPECIES_TABLE = {
     "woodland_edge"
    ],
    "abundance": 1,
+   "site": {
+    "moisture": 0.9,
+    "shade": 0.55,
+    "tolerance": 0.25
+   },
    "leaf": {
     "shape": "lanceolate",
     "length_m": 0.1,
@@ -1391,6 +1396,17 @@ export const SPECIES_TABLE = {
   {
    "id": 13,
    "key": "jewelweed",
+   "habitats": [
+    "wetland",
+    "woodland_edge",
+    "woodland"
+   ],
+   "abundance": 3,
+   "site": {
+    "moisture": 0.85,
+    "shade": 0.6,
+    "tolerance": 0.25
+   },
    "common": "Jewelweed (spotted touch-me-not)",
    "latin": "Impatiens capensis",
    "usda_symbol": "IMCA",
@@ -1411,12 +1427,6 @@ export const SPECIES_TABLE = {
     0.4,
     0.8
    ],
-   "habitats": [
-    "wetland",
-    "woodland_edge",
-    "woodland"
-   ],
-   "abundance": 3,
    "leaf": {
     "shape": "ovate",
     "length_m": 0.07,
@@ -1906,7 +1916,8 @@ export const SPECIES_TABLE = {
    },
    "note": "pink buds opening to nodding sky-blue bells in April floodplains, gone by midsummer",
    "estimates": [
-    "pheno"
+    "pheno",
+    "site"
    ],
    "sources": [
     {
@@ -1937,7 +1948,12 @@ export const SPECIES_TABLE = {
       "size notes"
      ]
     }
-   ]
+   ],
+   "site": {
+    "moisture": 0.65,
+    "shade": 0.7,
+    "tolerance": 0.3
+   }
   },
   {
    "id": 18,
@@ -2125,7 +2141,8 @@ export const SPECIES_TABLE = {
    },
    "note": "colonies of green umbrellas; one white flower hides under the leaves; yellowing by July",
    "estimates": [
-    "pheno"
+    "pheno",
+    "site"
    ],
    "sources": [
     {
@@ -2156,7 +2173,12 @@ export const SPECIES_TABLE = {
       "size notes"
      ]
     }
-   ]
+   ],
+   "site": {
+    "moisture": 0.55,
+    "shade": 0.75,
+    "tolerance": 0.25
+   }
   },
   {
    "id": 20,
@@ -2457,7 +2479,8 @@ export const SPECIES_TABLE = {
    },
    "note": "leathery evergreen fronds that lie flat in winter; stocking-shaped pinnae",
    "estimates": [
-    "pheno"
+    "pheno",
+    "site"
    ],
    "sources": [
     {
@@ -2488,7 +2511,12 @@ export const SPECIES_TABLE = {
       "size notes"
      ]
     }
-   ]
+   ],
+   "site": {
+    "moisture": 0.5,
+    "shade": 0.8,
+    "tolerance": 0.3
+   }
   },
   {
    "id": 23,
@@ -2560,7 +2588,8 @@ export const SPECIES_TABLE = {
    },
    "note": "big upright vase of fronds with cinnamon-brown fertile wands in the middle in spring; golden in fall",
    "estimates": [
-    "pheno"
+    "pheno",
+    "site"
    ],
    "sources": [
     {
@@ -2583,7 +2612,12 @@ export const SPECIES_TABLE = {
       "colors"
      ]
     }
-   ]
+   ],
+   "site": {
+    "moisture": 0.8,
+    "shade": 0.75,
+    "tolerance": 0.25
+   }
   },
   {
    "id": 24,
@@ -3214,7 +3248,8 @@ export const SPECIES_TABLE = {
    },
    "note": "tall flat blades and brown sausage heads that split into fluff over winter",
    "estimates": [
-    "pheno"
+    "pheno",
+    "site"
    ],
    "sources": [
     {
@@ -3245,7 +3280,12 @@ export const SPECIES_TABLE = {
       "size notes"
      ]
     }
-   ]
+   ],
+   "site": {
+    "moisture": 0.95,
+    "shade": 0.2,
+    "tolerance": 0.15
+   }
   },
   {
    "id": 30,
@@ -3326,7 +3366,8 @@ export const SPECIES_TABLE = {
    },
    "note": "dense fountain of round green stems with brown tufts poking out the side; green most of winter",
    "estimates": [
-    "pheno"
+    "pheno",
+    "site"
    ],
    "sources": [
     {
@@ -3357,7 +3398,12 @@ export const SPECIES_TABLE = {
       "size notes"
      ]
     }
-   ]
+   ],
+   "site": {
+    "moisture": 0.85,
+    "shade": 0.25,
+    "tolerance": 0.25
+   }
   },
   {
    "id": 31,
@@ -3441,7 +3487,8 @@ export const SPECIES_TABLE = {
    },
    "note": "blue-green summer clumps turning copper-orange in fall and holding the color all winter",
    "estimates": [
-    "pheno"
+    "pheno",
+    "site"
    ],
    "sources": [
     {
@@ -3472,7 +3519,12 @@ export const SPECIES_TABLE = {
       "size notes"
      ]
     }
-   ]
+   ],
+   "site": {
+    "moisture": 0.15,
+    "shade": 0.1,
+    "tolerance": 0.25
+   }
   },
   {
    "id": 32,
@@ -3674,7 +3726,8 @@ export const SPECIES_TABLE = {
    },
    "note": "old-field grass that stands bright orange-tan through a Virginia winter, silvery seed tufts",
    "estimates": [
-    "pheno"
+    "pheno",
+    "site"
    ],
    "sources": [
     {
@@ -3705,7 +3758,12 @@ export const SPECIES_TABLE = {
       "size notes"
      ]
     }
-   ]
+   ],
+   "site": {
+    "moisture": 0.2,
+    "shade": 0.15,
+    "tolerance": 0.3
+   }
   },
   {
    "id": 34,
@@ -4224,7 +4282,8 @@ export const SPECIES_TABLE = {
    },
    "note": "red rays tipped yellow around a maroon dome; Gulf and Atlantic dunes and roadsides",
    "estimates": [
-    "pheno"
+    "pheno",
+    "site"
    ],
    "sources": [
     {
@@ -4255,7 +4314,12 @@ export const SPECIES_TABLE = {
       "size notes"
      ]
     }
-   ]
+   ],
+   "site": {
+    "moisture": 0.15,
+    "shade": 0.1,
+    "tolerance": 0.3
+   }
   },
   {
    "id": 39,
@@ -4451,7 +4515,8 @@ export const SPECIES_TABLE = {
    },
    "note": "dune grass with arching leaves and nodding flat golden seed heads; dunes from Virginia to Florida",
    "estimates": [
-    "pheno"
+    "pheno",
+    "site"
    ],
    "sources": [
     {
@@ -4482,7 +4547,12 @@ export const SPECIES_TABLE = {
       "size notes"
      ]
     }
-   ]
+   ],
+   "site": {
+    "moisture": 0.25,
+    "shade": 0.05,
+    "tolerance": 0.2
+   }
   },
   {
    "id": 41,

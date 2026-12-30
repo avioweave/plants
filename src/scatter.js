@@ -10,6 +10,7 @@ import { SPECIES_TABLE, getSpecies } from './species.js';
 import { mulberry32, hash32, hashString, cellSeed, valueNoise2 } from './random.js';
 import { plantState, resolveDay } from './phenology.js';
 import { communityWeights, plantColor, FLOWER_SHARE } from './color.js';
+import { siteField, siteAffinity } from './site.js';
 
 export const VARIANTS = 4;
 
@@ -43,6 +44,11 @@ function weightsFor(habitat, zone, species, table) {
  *  ground(x, z): optional; returns the ground height, or null / NaN where nothing may grow (roads, water)
  *  includeDormant: keep plants that show nothing on this date (default false); max: cap on instances (200000;
  *    cells are visited row by row from z0, so a capped area is cut off at the far rows: size areas to fit)
+ *  site(x, z): optional; returns { moisture, shade } (0..1) at a point, used against each species' own
+ *    `site` preference (species.json) so cardinal-flower/jewelweed-style wet-shade species and little-bluestem-
+ *    style dry-sun species sort toward the ground they actually favor. Defaults to a noise field keyed off `seed`
+ *    (see site.js); pass `false` to turn affinity off and scatter exactly as before. Species without a `site`
+ *    preference are unaffected either way.
  * Returns an array of { id, x, y, z, species, variant, rot, scale, u } (u: per-plant random for phenology).
  */
 export function scatterPlants(o = {}) {
@@ -54,6 +60,7 @@ export function scatterPlants(o = {}) {
   const comm = weightsFor(o.habitat, o.zone, o.species, table);
   const out = [];
   if (!comm.length || density <= 0) return out;
+  const site = o.site === false ? null : (o.site || siteField(seed));
   const doy = o.date != null ? resolveDay(o.date) : null;
   const climate = { zone: o.zone, latitude: o.latitude };
   const max = o.max ?? 200000;
@@ -84,9 +91,11 @@ export function scatterPlants(o = {}) {
         const pick = r(), variant = Math.floor(r() * VARIANTS), rot = r() * Math.PI * 2, scale = 0.85 + 0.3 * r(), u = r();
         if (!B.inside(px, pz)) continue;
         let wsum = 0;
+        const s = site ? site(px, pz) : null;
         for (let i = 0; i < comm.length; i++) {
           const col = valueNoise2(px / colonyScale[i], pz / colonyScale[i], colonySeeds[i]);
-          const w = comm[i].w * (0.05 + col * col * 3);
+          let w = comm[i].w * (0.05 + col * col * 3);
+          if (s) w *= siteAffinity(comm[i].sp, s);
           ws[i] = w; wsum += w;
         }
         let t = pick * wsum, si = 0;
