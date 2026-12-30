@@ -536,12 +536,36 @@ function drawHead(P, pos, up, size, kind, r, o = {}) {
       return;
     }
     case 'puff': {
-      // seed clock / thistledown: shrinks as seeds blow away; a bare receptacle stays
+      // Seed clock / thistledown. Lewis: this used to be one low-poly opaque sphere ("solid white ball"), which
+      // can't look fuzzy/translucent and sways as one rigid lump. Instead draw the pappus as individual thin
+      // filaments radiating from the receptacle (Fibonacci-sphere directions, so the silhouette stays a ball):
+      // gaps between them let light through (no shrinking "fuzzy" sphere trick needed) and each filament's own
+      // tip height feeds the shared wind shader's per-vertex height-based lean (src/wind.js plantSway: sway
+      // grows with y), so filaments leaning up catch more wind than ones pointing down or sideways - the clock
+      // visibly deforms in wind instead of translating as a unit. Detached seeds drifting away are the separate
+      // floating-seed particle system (PlantField, seedhead.particle: 'pappus').
       const left = 1 - (st.released || 0) * 0.92;
       const isThistle = sp.key === 'bull_thistle';
       if (isThistle) sphere(g, pos, size * 0.3, [0.42, 0.42, 0.3], 0.4, 6, 4, 1.1);
-      if (left > 0.08) sphere(g, add(pos, mul(up, isThistle ? size * 0.35 : 0)), size * 0.45 * Math.sqrt(left), dried ? [0.8, 0.78, 0.72] : [0.95, 0.94, 0.9], 0.6, 7, 5);
-      else blob(g, pos, size * 0.08, [0.5, 0.4, 0.3], 0.3);
+      const headC = isThistle ? add(pos, mul(up, size * 0.35)) : pos;
+      if (left > 0.08) {
+        const base = dried ? [0.8, 0.78, 0.72] : [0.95, 0.94, 0.9];
+        const R = size * 0.46;
+        const n = Math.max(10, Math.round(26 * P.detail));
+        for (let k = 0; k < n; k++) {
+          // even coverage of the sphere so the shape doesn't depend on `left`, only how many filaments survive
+          const t2 = (k + 0.5) / n;
+          const phi = Math.acos(1 - 2 * t2), theta = k * 2.399963;
+          const d = [Math.sin(phi) * Math.cos(theta), Math.cos(phi), Math.sin(phi) * Math.sin(theta)];
+          if (r() > left) continue;                                 // seeds blow away one by one, not shrink together
+          const len = R * (0.8 + 0.35 * r());
+          const stalk = add(headC, mul(d, size * 0.03));
+          const tip = add(headC, mul(d, len));
+          const c = jitter(base, r, 0.025);
+          tube(g, [stalk, tip], [size * 0.007, size * 0.0009], c, 3, 1.3, c);
+          blob(g, tip, size * 0.016, c, 1.5, 1, d);                  // the tiny parachute at the tip
+        }
+      } else blob(g, headC, size * 0.08, [0.5, 0.4, 0.3], 0.3);
       return;
     }
     case 'spike': {

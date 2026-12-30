@@ -109,6 +109,32 @@ the nearest chunks win the budgets and the rest drop to the next tier. Each tier
 switch (`setTier('near', { enabled: false })`). Floating seeds (milkweed silk, dandelion and thistle down, goldenrod
 and aster fluff, cattail fluff) drift downwind from walking-tier plants in their release season.
 
+### Wind coverage
+
+Every vertex the generator emits carries a `flex` (bend, flutter) pair (`finish()` in `src/generator.js`): `bend`
+comes from the vertex's own height on the plant (so a tall stem tip leans more than its base, automatically, for
+every species and form - no per-species opt-in needed) and `flutter` is whatever each primitive call (`tube`,
+`ribbon`, `blob`, `sphere`, `disc`, `cone`) was given, deliberately higher for leaves/petals/florets/panicles
+(0.6-1.4) than for stiff stems (0.1-0.3). Both tiers that draw real geometry (walking meshes and near cards) run the
+same `plantSway()` (`src/wind.js`) in the vertex shader, so sway is consistent all the way out to ~75 m; the `mid`
+tier is a single colored point per plant and does not sway (there is nothing to bend). Surveyed while fixing the
+dandelion report:
+
+* The dandelion/thistle seed-head fix (above) is the only species-specific gap found; every other seed head, petal,
+  leaf and blade already gets bend + flutter from the primitives above.
+* **Known limitation, not fixed here:** `plantSway()`'s gust phase (`along`/`across`/`plantPhase`) is computed once
+  per plant instance (from its world position), not per vertex or per element. Two elements on the same plant with
+  the same `flutter` value move in lockstep; only their different heights (`bend`) make them diverge. That's close
+  enough for stems, leaves and petals (which differ in height anyway), but it is why the new pappus filaments still
+  sway as a loose group rather than fully independently - true per-filament independence would need a per-vertex
+  (or per-instance, for a particle approach) random phase threaded through `SWAY_VERTEX` in `src/render.js`, which
+  touches the shared material every species uses, so it is left as follow-up rather than bundled into this fix.
+* **Known limitation, not fixed here:** both tiers still use `MeshLambertMaterial` with a hand-rolled back-lit
+  translucency boost (`TRANSLUCENT_FRAGMENT`), not a PBR material - no roughness/specular variation between a waxy
+  leaf and a dry stalk, no real subsurface scattering. Moving to `MeshPhysicalMaterial` (or a custom PBR shader)
+  would be a renderer-wide change affecting every species' look, not a dandelion-specific fix, so it's reported here
+  as the follow-up Lewis asked about rather than attempted in this pass.
+
 ## Species
 
 41 species. Zones, heights and bloom seasons from the NC State Extension Plant Toolbox, native status from USDA
@@ -175,7 +201,15 @@ Integration notes for AvioWeave Sim, Surfaces and Trees: [docs/INTEGRATION.md](d
 ## Known issues
 
 * Plants are stylized: low-poly ribbons and polyhedra with vertex colors, no textures. Up close, grass blades are
-  flat strips, florets are small octahedra and seed puffs are low spheres.
+  flat strips and florets are small octahedra. Dandelion and bull thistle seed clocks are now individual pappus
+  filaments (`drawHead()`'s `'puff'` case in `src/generator.js`), not a solid sphere, but they still share one
+  wind phase per plant (see "Wind coverage" below) rather than swaying independently.
+* A plant with several flower scapes/heads can legitimately show more than one lifecycle stage at once (e.g. a
+  dandelion opening new flowers for weeks after its first scapes have gone to seed: `headKind()` in
+  `src/generator.js` resolves 'flower' vs 'bud' vs 'seed' per scape from that scape's own random draw, not once
+  per plant). Seeing both yellow flowers and white clocks on the same dandelion on the same day is realistic, not
+  a bug - the demo's "one species through the year" labels now call this out (`stageLabel()` in `docs/demo.js`)
+  instead of only ever printing one word.
 * The near cards are crossed billboards: from some angles you can see the cross. The tier switch is per chunk
   without a cross-fade, so a careful eye sees plants change between full mesh and card at about 14 m.
 * Vines either sprawl on the ground or climb a post at the plant's origin; they do not yet climb real trees, fences

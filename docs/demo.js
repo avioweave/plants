@@ -164,15 +164,28 @@ function buildGallery(keepCamera) {
   controls.enabled = true; controls.maxDistance = 60; controls.minDistance = 0.5;
 }
 
+// Phenology windows can overlap on purpose (e.g. dandelion keeps opening new flower scapes for weeks after its
+// first scapes have gone to seed), so one plant can legitimately carry both at once - headKind() (generator.js)
+// resolves that per scape, independently, from the scape's own random draw. One fixed single-seed plant can miss
+// a narrow transitional window entirely by chance (that's the "no clocks, no bald stalks" report); showing a
+// few neighboring variants per date is both more honest (a patch always has plants/scapes at slightly different
+// points in the same window) and far more likely to actually land on the transitional stages. See also README.
+const SEASON_VARIANT_SEEDS = [2, 6, 11];
+function stageLabel(st) {
+  let s = P.phaseName(st);
+  if (st.flower > 0.15 && st.seed > 0.15 && !/seed/.test(s)) s += ' + seed heads (some stalks already past bloom)';
+  else if (st.seed > 0.1 && st.released > 0.5 && !/seed/.test(s)) s += ' (seed heads mostly blown bald)';
+  return s;
+}
 function buildSeasons(keepCamera) {
   clearContent();
   const sp = P.getSpecies(state.species);
   const w = Math.max(0.55, Math.min(2.2, sp.spread_m[1] * 1.15, sp.form === 'vine' ? 1.6 : 9));
   SEASON_DAYS.forEach((d, i) => {
     const x = i * w;
-    plantAt(sp, x, 0, { day: d, seed: 2 });
+    SEASON_VARIANT_SEEDS.forEach((seed, j) => plantAt(sp, x, (j - 1) * w * 0.32, { day: d, seed }));
     const st = P.plantState(sp, d, 200, 0.5, P.SPECIES_TABLE, { zone: state.zone });
-    addLabel(`${dayLabel(d)} · ${P.phaseName(st)}`, new THREE.Vector3(x, 0, 0.6), '');
+    addLabel(`${dayLabel(d)} · ${stageLabel(st)}`, new THREE.Vector3(x, 0, 0.6 + w * 0.32), '');
   });
   content.add(groundPlane(200, srgb(turfColor(state.day))));
   const H = Math.max(0.4, sp.height_m[1] * (sp.form === 'vine' ? 0.12 : 1));
