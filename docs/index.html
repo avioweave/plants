@@ -36,7 +36,10 @@
       <option value="species">One plant</option>
       <option value="scene">Scene (walk / fly)</option>
     </select></label>
-    <label data-for="seasons species">Species <select id="species"></select></label>
+    <label data-for="seasons species" class="species-field">Species
+      <button type="button" id="speciesBtn" class="species-btn" aria-haspopup="true" aria-expanded="false"></button>
+      <select id="species" class="visually-hidden" aria-hidden="true" tabindex="-1"></select>
+    </label>
     <label data-for="gallery scene">Habitat <select id="habitat">
       <option value="meadow">Meadow</option>
       <option value="roadside">Roadside</option>
@@ -55,6 +58,11 @@
     <label data-for="scene" class="chk"><input type="checkbox" id="tMid" checked> mid</label>
     <label data-for="scene" class="chk"><input type="checkbox" id="tSeeds" checked> seeds</label>
   </form>
+  <div id="speciesPicker" class="species-picker" hidden>
+    <input type="search" id="speciesSearch" placeholder="Find a species (common or latin name)" aria-label="Find a species">
+    <div id="speciesGrid" class="species-grid" role="listbox" aria-label="Species"></div>
+    <p id="speciesNone" class="species-none" hidden>No species match.</p>
+  </div>
 </main>
 <script type="module" src="demo.js"></script>
 </body>

@@ -21,4 +21,28 @@ canvas#scene { display: block; width: 100%; height: 100%; outline: none; touch-a
   white-space: nowrap; }
 #labels div.s { font-size: 10px; color: #2a3a2a; }
 #labels div.h { font-size: 13px; font-weight: 600; transform: translate(0, -50%); }
+.visually-hidden { position: absolute !important; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden;
+  clip: rect(0, 0, 0, 0); white-space: nowrap; border: 0; }
+.species-btn { font: inherit; display: inline-flex; align-items: center; gap: 6px; padding: 3px 10px 3px 3px;
+  border: 1px solid #b9c2cc; border-radius: 999px; background: #fff; color: #10202e; cursor: pointer; max-width: 190px; }
+.species-btn::before { content: ''; width: 22px; height: 22px; border-radius: 50%; background: #e5e9ee no-repeat center/cover;
+  background-image: var(--icon, none); flex: none; }
+.species-btn span { overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.species-btn:hover, .species-btn[aria-expanded=true] { border-color: #5c7a99; }
+.species-picker { position: absolute; left: 8px; top: 48px; z-index: 5; width: min(520px, calc(100vw - 16px));
+  max-height: min(70vh, 560px); display: flex; flex-direction: column; background: #fcfbfb; border-radius: 10px;
+  box-shadow: 0 6px 24px rgba(0, 9, 34, 0.35); padding: 10px; gap: 8px; }
+.species-picker[hidden] { display: none; }
+.species-picker input[type=search] { font: inherit; padding: 7px 10px; border: 1px solid #b9c2cc; border-radius: 6px; }
+.species-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(76px, 1fr)); gap: 6px; overflow-y: auto; padding: 2px; }
+.species-opt { display: flex; flex-direction: column; align-items: center; gap: 4px; padding: 6px 4px; border: 1px solid transparent;
+  border-radius: 8px; background: none; cursor: pointer; font: inherit; color: #10202e; text-align: center; }
+.species-opt:hover { background: #eef2f6; }
+.species-opt[aria-selected=true] { background: #dbe8f5; border-color: #5c7a99; }
+.species-opt img { width: 52px; height: 52px; border-radius: 6px; background: #eef1e9; object-fit: cover; pointer-events: none; }
+.species-opt span { font-size: 11px; line-height: 1.2; max-width: 74px; overflow: hidden; text-overflow: ellipsis;
+  display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; }
+.species-opt .inv { color: #a3291d; }
+.species-opt[hidden] { display: none; }
+.species-none { margin: 0; padding: 10px; text-align: center; color: #567065; }
 @media (max-width: 760px) { .help { display: none; } .bar select, .bar input[type=range] { max-width: 120px; } }

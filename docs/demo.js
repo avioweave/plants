@@ -47,10 +47,64 @@ for (const [k, v] of new URLSearchParams(location.hash.slice(1))) {
 // ---------------------------------------------------------------- UI
 for (const sp of P.SPECIES) $('species').add(new Option(`${sp.common}${sp.invasive ? ' (invasive)' : ''}`, sp.key));
 for (const z of ZONES) $('zone').add(new Option(z, z));
+
+// ------------------------------------------------- species icon picker
+// The plain <select id="species"> (41 text options) is hard to scan by eye, so it's replaced in the UI by a
+// button + searchable icon grid; the select itself is kept (visually hidden) as the single source of truth so the
+// rest of the state/URL-hash wiring below doesn't change. Icons are pre-downsized 128x128 PNGs committed under
+// docs/species-icons/<key>.png (generated from the 768x1024 docs/seed-catalog/catalog/<key>.png cutouts) so the
+// browser never has to downsample 41 full-res images at once.
+const speciesBtn = $('speciesBtn');
+const picker = $('speciesPicker');
+const grid = $('speciesGrid');
+const search = $('speciesSearch');
+const none = $('speciesNone');
+const speciesOpts = [];
+for (const sp of P.SPECIES) {
+  const btn = document.createElement('button');
+  btn.type = 'button'; btn.className = 'species-opt'; btn.dataset.key = sp.key; btn.role = 'option';
+  btn.dataset.search = (sp.common + ' ' + sp.latin).toLowerCase();
+  btn.title = `${sp.common} (${sp.latin})`;
+  const img = document.createElement('img');
+  img.src = `species-icons/${sp.key}.png`; img.alt = ''; img.loading = 'lazy'; img.width = 52; img.height = 52;
+  const span = document.createElement('span');
+  span.textContent = sp.common;
+  if (sp.invasive) { const inv = document.createElement('span'); inv.className = 'inv'; inv.textContent = ' (invasive)'; span.appendChild(inv); }
+  btn.append(img, span);
+  btn.addEventListener('click', () => { set({ species: sp.key }); closePicker(); });
+  grid.appendChild(btn);
+  speciesOpts.push(btn);
+}
+function syncPicker() {
+  const sp = P.getSpecies(state.species);
+  speciesBtn.style.setProperty('--icon', `url(species-icons/${state.species}.png)`);
+  speciesBtn.textContent = ''; const span = document.createElement('span'); span.textContent = sp.common; speciesBtn.appendChild(span);
+  for (const o of speciesOpts) o.setAttribute('aria-selected', String(o.dataset.key === state.species));
+}
+function openPicker() {
+  picker.hidden = false; speciesBtn.setAttribute('aria-expanded', 'true');
+  search.value = ''; filterPicker();
+  const sel = grid.querySelector('[aria-selected=true]');
+  (sel || search).scrollIntoView?.({ block: 'nearest' });
+  search.focus();
+}
+function closePicker() { picker.hidden = true; speciesBtn.setAttribute('aria-expanded', 'false'); }
+function filterPicker() {
+  const term = search.value.trim().toLowerCase();
+  let n = 0;
+  for (const o of speciesOpts) { const vis = !term || o.dataset.search.includes(term); o.hidden = !vis; if (vis) n++; }
+  none.hidden = n > 0;
+}
+speciesBtn.addEventListener('click', () => (picker.hidden ? openPicker() : closePicker()));
+search.addEventListener('input', filterPicker);
+document.addEventListener('click', (e) => { if (!picker.hidden && !picker.contains(e.target) && e.target !== speciesBtn) closePicker(); });
+document.addEventListener('keydown', (e) => { if (e.key === 'Escape' && !picker.hidden) { closePicker(); speciesBtn.focus(); } });
+
 const sync = () => {
   $('view').value = state.view; $('species').value = state.species; $('habitat').value = state.habitat; $('cam').value = state.cam;
   $('day').value = state.day; $('zone').value = state.zone; $('wind').value = state.wind;
   $('dayOut').textContent = dayLabel(state.day);
+  syncPicker();
   const b = P.BEAUFORT[state.wind];
   $('windOut').textContent = `F${b.force} ${b.name.toLowerCase()}`;
   for (const l of document.querySelectorAll('[data-for]')) l.hidden = !l.dataset.for.split(' ').includes(state.view);
