@@ -27,6 +27,11 @@ All AvioWeave libraries: https://github.com/avioweave (site: https://avioweave.g
 slider through the year, one species on eight dates, and meadow / roadside / woodland-edge / wetland / lawn / dune /
 woodland scenes to walk through or fly over, with a wind slider, tier switches and an fps readout.
 
+**Seed catalog:** https://avioweave.github.io/plants/docs/seed-catalog/ &mdash; a browsable page of seed-packet-front
+and catalog/cutout artwork for all 41 species, searchable by name and filterable by native/introduced/invasive
+status. The artwork is AI-generated (ChatGPT) for creative/display use, not for plant identification &mdash; verify
+species details yourself before printing or relying on them for identification.
+
 Plain JavaScript modules, no build step. [three.js](https://threejs.org/) is the only thing it needs (a peer
 dependency; tested with r187). Same species + seed + date + zone = the same plant, every time.
 

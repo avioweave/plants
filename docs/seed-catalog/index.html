@@ -1,0 +1,97 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>AvioWeave Plants: seed catalog</title>
+<meta name="description" content="Browsable seed-packet and catalog artwork for all 41 AvioWeave Plants species, with native/introduced/invasive status.">
+<meta property="og:type" content="website">
+<meta property="og:title" content="AvioWeave Plants: seed catalog">
+<meta property="og:description" content="AI-generated seed-packet-front and catalog/cutout artwork for all 41 species, searchable and filterable by native status.">
+<meta property="og:url" content="https://avioweave.github.io/plants/docs/seed-catalog/">
+<link rel="icon" href="../brand/favicon.ico" sizes="any">
+<link rel="icon" type="image/png" sizes="32x32" href="../brand/favicon-32.png">
+<link rel="apple-touch-icon" href="../brand/apple-touch-icon.png">
+<link rel="stylesheet" href="seed-catalog.css">
+</head>
+<body>
+<form class="bar" id="bar" onsubmit="return false">
+  <a class="home" href="https://avioweave.github.io/" title="AvioWeave: all libraries and apps"><img src="../brand/avioweave-icon-rounded.svg" width="22" height="22" alt="AvioWeave"></a>
+  <a class="title" href="../index.html" title="Back to the 3D demo">AvioWeave Plants</a>
+  <input type="search" id="q" placeholder="Common or scientific name" aria-label="Find a species">
+  <label>Status <select id="status" aria-label="Native status">
+    <option value="">All species</option>
+    <option value="native">Native</option>
+    <option value="introduced">Introduced</option>
+    <option value="invasive">Invasive</option>
+  </select></label>
+  <output id="count"></output>
+</form>
+<header class="intro">
+  <h1>Seed catalog</h1>
+  <p>Seed-packet-front and catalog/cutout artwork for the 41 species in <a href="../index.html">AvioWeave Plants</a>'
+  <a href="https://github.com/avioweave/plants/blob/main/src/species.json">species.json</a>. Select a photo to open the
+  full-size file.</p>
+  <p class="disclaimer">These images are AI-generated (ChatGPT) for creative/display use only &mdash; not for plant
+  identification. Native, introduced and invasive status follows the AvioWeave Plants species data; verify species
+  details yourself before printing or relying on them for identification.</p>
+</header>
+<main id="main"></main>
+<footer>AI-generated botanical images for creative use. Native status follows the AvioWeave Plants repository.
+Verify species details before printing or using for identification.</footer>
+<script type="module">
+const res = await fetch('../../src/species.json');
+const data = await res.json();
+const species = data.species.filter(s => s.key); // all 41 have keys
+
+const main = document.getElementById('main');
+const q = document.getElementById('q');
+const status = document.getElementById('status');
+const count = document.getElementById('count');
+
+function statusOf(s) { return s.invasive ? 'invasive' : (s.native ? 'native' : 'introduced'); }
+function badgeLabel(s) {
+  const st = statusOf(s);
+  if (st === 'invasive') return 'Invasive';
+  if (st === 'native') return 'Native';
+  return 'Introduced';
+}
+
+// species.json ships in this repo (not user input), so building markup from
+// its fields with innerHTML here is safe; no untrusted/remote data involved.
+for (const s of species) {
+  const art = document.createElement('article');
+  art.dataset.status = statusOf(s);
+  art.dataset.search = (s.common + ' ' + s.latin).toLowerCase();
+  art.innerHTML = `
+    <div class="imgs">
+      <a href="packet/${s.key}.jpg" title="Open full-size seed-packet photo"><img src="packet/${s.key}.jpg" alt="${s.common} seed packet, in habitat" loading="lazy"><span>Packet · JPG ↗</span></a>
+      <a href="catalog/${s.key}.png" title="Open full-size catalog cutout"><img src="catalog/${s.key}.png" alt="${s.common} isolated catalog cutout" loading="lazy"><span>Catalog · PNG ↗</span></a>
+    </div>
+    <div class="body">
+      <h2>${s.common}</h2>
+      <div class="latin">${s.latin}</div>
+      <div class="badges">
+        <span class="badge ${statusOf(s)}">${badgeLabel(s)}</span>
+      </div>
+    </div>`;
+  main.appendChild(art);
+}
+
+function apply() {
+  const term = q.value.trim().toLowerCase();
+  const want = status.value;
+  let n = 0;
+  for (const art of main.children) {
+    const matches = (!want || art.dataset.status === want) && (!term || art.dataset.search.includes(term));
+    art.hidden = !matches;
+    if (matches) n++;
+  }
+  count.textContent = n + (n === 1 ? ' species' : ' species');
+}
+q.oninput = apply;
+status.oninput = apply;
+apply();
+</script>
+</body>
+</html>
