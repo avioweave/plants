@@ -399,7 +399,7 @@ function drawHead(P, pos, up, size, kind, r, o = {}) {
     case 'ray': {
       const petals = Math.min(F.petals || 12, Math.round(22 * P.detail));
       const dr = size * (F.cone > 0.5 ? 0.17 : 0.13);
-      disc(g, pos, up, dr, size * (F.cone || 0) * 0.35, center, 7);
+      disc(g, pos, up, dr, size * (F.cone || 0) * 0.35, center, Math.max(6, Math.round(12 * P.detail)));
       const side = perp(up), fwd = cross(up, side);
       const droop = F.droop || 0;
       const pl = size * 0.5 - dr * 0.4;
@@ -417,7 +417,7 @@ function drawHead(P, pos, up, size, kind, r, o = {}) {
     }
     case 'cone': {
       const dr = size * (F.cone > 0.5 ? 0.2 : 0.15);
-      disc(g, pos, up, dr, size * Math.max(0.25, (F.cone || 0.3)) * 0.45, dried ? shade(st.seedColor, 0.9) : seedC, 7);
+      disc(g, pos, up, dr, size * Math.max(0.25, (F.cone || 0.3)) * 0.45, dried ? shade(st.seedColor, 0.9) : seedC, Math.max(6, Math.round(12 * P.detail)));
       if (!dried && st.ripe < 0.6) {
         // a few withered rays hang on early
         const side = perp(up), fwd = cross(up, side);
@@ -432,7 +432,7 @@ function drawHead(P, pos, up, size, kind, r, o = {}) {
       if (type === 'bulbils') { for (let i = 0; i < 7; i++) blob(g, add(pos, [(r() - 0.5) * size * 0.5, r() * size * 0.25, (r() - 0.5) * size * 0.5]), size * 0.12, jitter(seedC, r), 0.4); return; }
       if (F.drooping && kind !== 'seed') {
         // milkweed: a loose ball of drooping florets on a short stalk
-        const n = 14;
+        const n = Math.max(8, Math.round(14 * P.detail));
         for (let i = 0; i < n; i++) {
           const a = i * 2.39996, el = -0.2 - 0.9 * (i / n);
           const d = dirAE(a, el);
@@ -457,10 +457,10 @@ function drawHead(P, pos, up, size, kind, r, o = {}) {
         const h = nest ? size * 0.28 : (F.dome || 0) * size * 0.15 * (1 - rr / (size * 0.42));
         const c = add(add(pos, mul(radial, rr)), mul(up, h));
         const ucol = jitter(col, r, 0.04);
-        disc(g, c, nest ? norm(add(up, mul(radial, -1.2))) : up, size * (nest ? 0.07 : 0.1), size * 0.03, ucol, 6, 0.5);
+        disc(g, c, nest ? norm(add(up, mul(radial, -1.2))) : up, size * (nest ? 0.07 : 0.1), size * 0.03, ucol, Math.max(6, Math.round(12 * P.detail)), 0.5);
         if (!nest) tube(g, [pos, c], [0.0007, 0.0006], shade(GREEN, 0.9), 3, 0.4);
       }
-      if (!nest) disc(g, add(pos, mul(up, size * 0.05)), up, size * 0.1, size * 0.04, jitter(col, r, 0.03), 6, 0.5);
+      if (!nest) disc(g, add(pos, mul(up, size * 0.05)), up, size * 0.1, size * 0.04, jitter(col, r, 0.03), Math.max(6, Math.round(12 * P.detail)), 0.5);
       if (!nest && F.center && sp.key === 'queen_annes_lace' && r() < 0.6) blob(g, add(pos, mul(up, size * 0.07)), size * 0.03, center, 0.4);
       return;
     }
@@ -716,7 +716,7 @@ function drawHead(P, pos, up, size, kind, r, o = {}) {
         return;
       }
       // little bluestem / broomsedge: fluffy tufts along the upper culm
-      const n = 5;
+      const n = Math.max(3, Math.round(5 * P.detail));
       for (let k = 0; k < n; k++) {
         const c = add(pos, mul(axis, -size * k * 0.55));
         const d = norm(add(dirAE(k * 2.39996, 0.6), mul(axis, 0.6)));
