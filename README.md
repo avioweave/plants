@@ -2,6 +2,9 @@
 
 # AvioWeave Plants
 
+<img src="icon.svg" width="72" height="72" alt="icon" align="right">
+
+
 [![AvioWeave Plants: 41 species through the seasons. Purple coneflowers and black-eyed Susans among tall grasses and ferns on a hilltop, with a valley and river under a sunrise.](docs/social-preview-640.jpg)](docs/social-preview.jpg)
 
 Procedural wildflowers, weeds, ferns, clumping grasses, rushes and vines for three.js: 41 species of Virginia, the
